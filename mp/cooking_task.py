@@ -607,7 +607,7 @@ class CookingRunner:
             if os.environ.get("COOK_DEBUG"):
                 try:
                     cv2.imencode(".png", self.grab())[1].tofile(
-                        f"F:/CookPetit/logs/dbg_popup_{int(time.time())}.png")
+                        str(ROOT / "logs" / f"dbg_popup_{int(time.time())}.png"))
                 except Exception:
                     pass
             self.log(f"      → 点击后 page()={self.page()}")
