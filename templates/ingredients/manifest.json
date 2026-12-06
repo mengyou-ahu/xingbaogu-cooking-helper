@@ -1,0 +1,244 @@
+{
+ "cactus-fruit": {
+  "base": {
+   "file": "30267_Item_204FruitRes_xianrenzhangguo_s.png"
+  }
+ },
+ "cabbage": {
+  "base": {
+   "file": "120068_Item_207CropRes_yibanjuanxincai_s.png"
+  },
+  "purple": {
+   "file": "120070_Item_207CropRes_juxingjuanxincai_s.png"
+  },
+  "gold": {
+   "file": "120071_Item_207CropRes_tejijuanxincai_s.png"
+  }
+ },
+ "potato": {
+  "base": {
+   "file": "120040_Item_207CropRes_yibantudou_s.png"
+  },
+  "purple": {
+   "file": "120042_Item_207CropRes_juxingtudou_s.png"
+  },
+  "gold": {
+   "file": "120043_Item_207CropRes_tejitudou_s.png"
+  }
+ },
+ "garlic": {
+  "base": {
+   "file": "120166_Item_207CropRes_yibandasuan_s.png"
+  },
+  "purple": {
+   "file": "120168_Item_207CropRes_juxingdasuan_s.png"
+  },
+  "gold": {
+   "file": "120169_Item_207CropRes_tejidasuan_s.png"
+  }
+ },
+ "milk": {
+  "base": {
+   "file": "2000052_GameplayEntity_Cook_Milk_s.png"
+  }
+ },
+ "wheat": {
+  "base": {
+   "file": "30215_Item_207CropRes_yibanxiaomai_s.png"
+  },
+  "purple": {
+   "file": "30217_Item_207CropRes_juxingxiaomai_s.png"
+  },
+  "gold": {
+   "file": "30218_ltem_207CropRes_tejixiaomai_s.png"
+  }
+ },
+ "plum": {
+  "base": {
+   "file": "30169_Item_204FruitRes_lizi_s.png"
+  }
+ },
+ "sea-urchin": {
+  "base": {
+   "file": "43014_Cre_2biobeach_haidan_s.png"
+  }
+ },
+ "avocado": {
+  "base": {
+   "file": "30265_Item_204FruitRes_niuyouguo_s.png"
+  }
+ },
+ "corn": {
+  "base": {
+   "file": "120096_Item_207CropRes_yibanyumi_s.png"
+  },
+  "purple": {
+   "file": "120098_Item_207CropRes_juxingyumi_s.png"
+  },
+  "gold": {
+   "file": "120099_Item_207CropRes_tejiyumi_s.png"
+  }
+ },
+ "melon": {
+  "base": {
+   "file": "120008_Item_207CropRes_yibantiangua_s.png"
+  },
+  "purple": {
+   "file": "120010_Item_207CropRes_juxingtiangua_s.png"
+  },
+  "gold": {
+   "file": "120011_Item_207CropRes_tejitiangua_s.png"
+  }
+ },
+ "tomato": {
+  "base": {
+   "file": "30220_Item_207CropRes_yibanfanqie_s.png"
+  },
+  "purple": {
+   "file": "30222_Item_207CropRes_juxingfanqie_s.png"
+  },
+  "gold": {
+   "file": "30223_Item_207CropRes_tejifanqie_s.png"
+  }
+ },
+ "rice": {
+  "base": {
+   "file": "120027_Item_207CropRes_yibanshuidao_s.png"
+  },
+  "purple": {
+   "file": "120029_Item_207CropRes_juxingshuidao_s.png"
+  },
+  "gold": {
+   "file": "120030_Item_207CropRes_tejishuidao_s.png"
+  }
+ },
+ "bamboo-shoot": {
+  "base": {
+   "file": "30268_Item_204FruitRes_zhusun_s.png"
+  }
+ },
+ "meat": {
+  "base": {
+   "file": "2000050_GameplayEntity_Cook_Meat_s.png"
+  }
+ },
+ "carrot": {
+  "base": {
+   "file": "120138_Item_207CropRes_yibanhuluobo_s.png"
+  },
+  "purple": {
+   "file": "120140_Item_207CropRes_juxinghuluobo_s.png"
+  },
+  "gold": {
+   "file": "120141_Item_207CropRes_tejihuluobo_s.png"
+  }
+ },
+ "mango": {
+  "base": {
+   "file": "30266_Item_204FruitRes_mangguo_s.png"
+  }
+ },
+ "apple": {
+  "base": {
+   "file": "30161_Item_204FruitRes_pingguo_s.png"
+  }
+ },
+ "eggplant": {
+  "base": {
+   "file": "120152_Item_207CropRes_yibanqiezi_s.png"
+  },
+  "purple": {
+   "file": "120154_Item_207CropRes_juxingqiezi_s.png"
+  },
+  "gold": {
+   "file": "120155_Item_207CropRes_tejiqiezi_s.png"
+  }
+ },
+ "strawberry": {
+  "base": {
+   "file": "120110_Item_207CropRes_yibancaomei_s.png"
+  },
+  "purple": {
+   "file": "120112_Item_207CropRes_juxingcaomei_s.png"
+  },
+  "gold": {
+   "file": "120113_Item_207CropRes_tejicaomei_s.png"
+  }
+ },
+ "pineapple": {
+  "base": {
+   "file": "120054_Item_207CropRes_yibanboluo_s.png"
+  },
+  "purple": {
+   "file": "120056_Item_207CropRes_juxingboluo_s.png"
+  },
+  "gold": {
+   "file": "120057_Item_207CropRes_tejiboluo_s.png"
+  }
+ },
+ "blueberry": {
+  "base": {
+   "file": "120208_Item_207CropRes_yibanlanmei_s.png"
+  },
+  "purple": {
+   "file": "120210_Item_207CropRes_juxinglanmei_s.png"
+  },
+  "gold": {
+   "file": "120211_Item_207CropRes_tejilanmei_s.png"
+  }
+ },
+ "egg": {
+  "base": {
+   "file": "2000051_GameplayEntity_Cook_Egg_s.png"
+  }
+ },
+ "chili": {
+  "base": {
+   "file": "120082_Item_207CropRes_yibanlajiao_s.png"
+  },
+  "purple": {
+   "file": "120084_Item_207CropRes_juxinglajiao_s.png"
+  },
+  "gold": {
+   "file": "120085_Item_207CropRes_tejilajiao_s.png"
+  }
+ },
+ "cucumber": {
+  "base": {
+   "file": "120124_Item_207CropRes_yibanhuanggua_s.png"
+  },
+  "purple": {
+   "file": "120126_Item_207CropRes_juxinghuanggua_s.png"
+  },
+  "gold": {
+   "file": "120127_Item_207CropRes_tejihuanggua_s.png"
+  }
+ },
+ "bamboo": {
+  "base": {
+   "file": "30109_Item_201WoodRes_zhuzi_s.png"
+  }
+ },
+ "passion-fruit": {
+  "base": {
+   "file": "30261_Item_207CropRes_yibanbaixiangguo_s.png"
+  },
+  "purple": {
+   "file": "30263_Item_207CropRes_juxingbaixiangguo_s.png"
+  },
+  "gold": {
+   "file": "30264_Item_207CropRes_tejibaixiangguo_s.png"
+  }
+ },
+ "dragon-fruit": {
+  "base": {
+   "file": "120180_Item_207CropRes_yibanhuolongguo_s.png"
+  },
+  "purple": {
+   "file": "120182_Item_207CropRes_juxinghuolongguo_s.png"
+  },
+  "gold": {
+   "file": "120183_Item_207CropRes_tejihuolongguo_s.png"
+  }
+ }
+}

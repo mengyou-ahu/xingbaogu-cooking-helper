@@ -1,0 +1,614 @@
+{
+ "30212": {
+  "file": "30212.png"
+ },
+ "30213": {
+  "file": "30213.png"
+ },
+ "30214": {
+  "file": "30214.png",
+  "name": "小麦（stunted）",
+  "ingredient": "wheat",
+  "tier": "stunted"
+ },
+ "30215": {
+  "file": "30215.png",
+  "name": "小麦（normal）",
+  "ingredient": "wheat",
+  "tier": "normal"
+ },
+ "30216": {
+  "file": "30216.png",
+  "name": "小麦（odd）",
+  "ingredient": "wheat",
+  "tier": "odd"
+ },
+ "30217": {
+  "file": "30217.png",
+  "name": "小麦（bountiful）",
+  "ingredient": "wheat",
+  "tier": "bountiful"
+ },
+ "30218": {
+  "file": "30218.png",
+  "name": "小麦（dreamcrown）",
+  "ingredient": "wheat",
+  "tier": "dreamcrown"
+ },
+ "30219": {
+  "file": "30219.png",
+  "name": "番茄（stunted）",
+  "ingredient": "tomato",
+  "tier": "stunted"
+ },
+ "30220": {
+  "file": "30220.png",
+  "name": "番茄（normal）",
+  "ingredient": "tomato",
+  "tier": "normal"
+ },
+ "30221": {
+  "file": "30221.png",
+  "name": "番茄（odd）",
+  "ingredient": "tomato",
+  "tier": "odd"
+ },
+ "30222": {
+  "file": "30222.png",
+  "name": "番茄（bountiful）",
+  "ingredient": "tomato",
+  "tier": "bountiful"
+ },
+ "30223": {
+  "file": "30223.png",
+  "name": "番茄（dreamcrown）",
+  "ingredient": "tomato",
+  "tier": "dreamcrown"
+ },
+ "30259": {
+  "file": "30259.png"
+ },
+ "30260": {
+  "file": "30260.png",
+  "name": "百香果（stunted）",
+  "ingredient": "passion-fruit",
+  "tier": "stunted"
+ },
+ "30261": {
+  "file": "30261.png",
+  "name": "百香果（normal）",
+  "ingredient": "passion-fruit",
+  "tier": "normal"
+ },
+ "30262": {
+  "file": "30262.png",
+  "name": "百香果（odd）",
+  "ingredient": "passion-fruit",
+  "tier": "odd"
+ },
+ "30263": {
+  "file": "30263.png",
+  "name": "百香果（bountiful）",
+  "ingredient": "passion-fruit",
+  "tier": "bountiful"
+ },
+ "30264": {
+  "file": "30264.png",
+  "name": "百香果（dreamcrown）",
+  "ingredient": "passion-fruit",
+  "tier": "dreamcrown"
+ },
+ "50160": {
+  "file": "50160.png"
+ },
+ "50168": {
+  "file": "50168.png"
+ },
+ "50328": {
+  "file": "50328.png"
+ },
+ "120006": {
+  "file": "120006.png"
+ },
+ "120007": {
+  "file": "120007.png",
+  "name": "甜瓜（stunted）",
+  "ingredient": "melon",
+  "tier": "stunted"
+ },
+ "120008": {
+  "file": "120008.png",
+  "name": "甜瓜（normal）",
+  "ingredient": "melon",
+  "tier": "normal"
+ },
+ "120009": {
+  "file": "120009.png",
+  "name": "甜瓜（odd）",
+  "ingredient": "melon",
+  "tier": "odd"
+ },
+ "120010": {
+  "file": "120010.png",
+  "name": "甜瓜（bountiful）",
+  "ingredient": "melon",
+  "tier": "bountiful"
+ },
+ "120011": {
+  "file": "120011.png",
+  "name": "甜瓜（dreamcrown）",
+  "ingredient": "melon",
+  "tier": "dreamcrown"
+ },
+ "120018": {
+  "file": "120018.png"
+ },
+ "120025": {
+  "file": "120025.png"
+ },
+ "120026": {
+  "file": "120026.png",
+  "name": "水稻（stunted）",
+  "ingredient": "rice",
+  "tier": "stunted"
+ },
+ "120027": {
+  "file": "120027.png",
+  "name": "水稻（normal）",
+  "ingredient": "rice",
+  "tier": "normal"
+ },
+ "120028": {
+  "file": "120028.png",
+  "name": "水稻（odd）",
+  "ingredient": "rice",
+  "tier": "odd"
+ },
+ "120029": {
+  "file": "120029.png",
+  "name": "水稻（bountiful）",
+  "ingredient": "rice",
+  "tier": "bountiful"
+ },
+ "120030": {
+  "file": "120030.png",
+  "name": "水稻（dreamcrown）",
+  "ingredient": "rice",
+  "tier": "dreamcrown"
+ },
+ "120037": {
+  "file": "120037.png"
+ },
+ "120038": {
+  "file": "120038.png"
+ },
+ "120039": {
+  "file": "120039.png",
+  "name": "土豆（stunted）",
+  "ingredient": "potato",
+  "tier": "stunted"
+ },
+ "120040": {
+  "file": "120040.png",
+  "name": "土豆（normal）",
+  "ingredient": "potato",
+  "tier": "normal"
+ },
+ "120041": {
+  "file": "120041.png",
+  "name": "土豆（odd）",
+  "ingredient": "potato",
+  "tier": "odd"
+ },
+ "120042": {
+  "file": "120042.png",
+  "name": "土豆（bountiful）",
+  "ingredient": "potato",
+  "tier": "bountiful"
+ },
+ "120043": {
+  "file": "120043.png",
+  "name": "土豆（dreamcrown）",
+  "ingredient": "potato",
+  "tier": "dreamcrown"
+ },
+ "120050": {
+  "file": "120050.png"
+ },
+ "120052": {
+  "file": "120052.png"
+ },
+ "120053": {
+  "file": "120053.png",
+  "name": "菠萝（stunted）",
+  "ingredient": "pineapple",
+  "tier": "stunted"
+ },
+ "120054": {
+  "file": "120054.png",
+  "name": "菠萝（normal）",
+  "ingredient": "pineapple",
+  "tier": "normal"
+ },
+ "120055": {
+  "file": "120055.png",
+  "name": "菠萝（odd）",
+  "ingredient": "pineapple",
+  "tier": "odd"
+ },
+ "120056": {
+  "file": "120056.png",
+  "name": "菠萝（bountiful）",
+  "ingredient": "pineapple",
+  "tier": "bountiful"
+ },
+ "120057": {
+  "file": "120057.png",
+  "name": "菠萝（dreamcrown）",
+  "ingredient": "pineapple",
+  "tier": "dreamcrown"
+ },
+ "120064": {
+  "file": "120064.png"
+ },
+ "120066": {
+  "file": "120066.png"
+ },
+ "120067": {
+  "file": "120067.png",
+  "name": "卷心菜（stunted）",
+  "ingredient": "cabbage",
+  "tier": "stunted"
+ },
+ "120068": {
+  "file": "120068.png",
+  "name": "卷心菜（normal）",
+  "ingredient": "cabbage",
+  "tier": "normal"
+ },
+ "120069": {
+  "file": "120069.png",
+  "name": "卷心菜（odd）",
+  "ingredient": "cabbage",
+  "tier": "odd"
+ },
+ "120070": {
+  "file": "120070.png",
+  "name": "卷心菜（bountiful）",
+  "ingredient": "cabbage",
+  "tier": "bountiful"
+ },
+ "120071": {
+  "file": "120071.png",
+  "name": "卷心菜（dreamcrown）",
+  "ingredient": "cabbage",
+  "tier": "dreamcrown"
+ },
+ "120078": {
+  "file": "120078.png"
+ },
+ "120080": {
+  "file": "120080.png"
+ },
+ "120081": {
+  "file": "120081.png",
+  "name": "辣椒（stunted）",
+  "ingredient": "chili",
+  "tier": "stunted"
+ },
+ "120082": {
+  "file": "120082.png",
+  "name": "辣椒（normal）",
+  "ingredient": "chili",
+  "tier": "normal"
+ },
+ "120083": {
+  "file": "120083.png",
+  "name": "辣椒（odd）",
+  "ingredient": "chili",
+  "tier": "odd"
+ },
+ "120084": {
+  "file": "120084.png",
+  "name": "辣椒（bountiful）",
+  "ingredient": "chili",
+  "tier": "bountiful"
+ },
+ "120085": {
+  "file": "120085.png",
+  "name": "辣椒（dreamcrown）",
+  "ingredient": "chili",
+  "tier": "dreamcrown"
+ },
+ "120092": {
+  "file": "120092.png"
+ },
+ "120094": {
+  "file": "120094.png"
+ },
+ "120095": {
+  "file": "120095.png",
+  "name": "玉米（stunted）",
+  "ingredient": "corn",
+  "tier": "stunted"
+ },
+ "120096": {
+  "file": "120096.png",
+  "name": "玉米（normal）",
+  "ingredient": "corn",
+  "tier": "normal"
+ },
+ "120097": {
+  "file": "120097.png",
+  "name": "玉米（odd）",
+  "ingredient": "corn",
+  "tier": "odd"
+ },
+ "120098": {
+  "file": "120098.png",
+  "name": "玉米（bountiful）",
+  "ingredient": "corn",
+  "tier": "bountiful"
+ },
+ "120099": {
+  "file": "120099.png",
+  "name": "玉米（dreamcrown）",
+  "ingredient": "corn",
+  "tier": "dreamcrown"
+ },
+ "120106": {
+  "file": "120106.png"
+ },
+ "120108": {
+  "file": "120108.png"
+ },
+ "120109": {
+  "file": "120109.png",
+  "name": "草莓（stunted）",
+  "ingredient": "strawberry",
+  "tier": "stunted"
+ },
+ "120110": {
+  "file": "120110.png",
+  "name": "草莓（normal）",
+  "ingredient": "strawberry",
+  "tier": "normal"
+ },
+ "120111": {
+  "file": "120111.png",
+  "name": "草莓（odd）",
+  "ingredient": "strawberry",
+  "tier": "odd"
+ },
+ "120112": {
+  "file": "120112.png",
+  "name": "草莓（bountiful）",
+  "ingredient": "strawberry",
+  "tier": "bountiful"
+ },
+ "120113": {
+  "file": "120113.png",
+  "name": "草莓（dreamcrown）",
+  "ingredient": "strawberry",
+  "tier": "dreamcrown"
+ },
+ "120120": {
+  "file": "120120.png"
+ },
+ "120122": {
+  "file": "120122.png"
+ },
+ "120123": {
+  "file": "120123.png",
+  "name": "黄瓜（stunted）",
+  "ingredient": "cucumber",
+  "tier": "stunted"
+ },
+ "120124": {
+  "file": "120124.png",
+  "name": "黄瓜（normal）",
+  "ingredient": "cucumber",
+  "tier": "normal"
+ },
+ "120125": {
+  "file": "120125.png",
+  "name": "黄瓜（odd）",
+  "ingredient": "cucumber",
+  "tier": "odd"
+ },
+ "120126": {
+  "file": "120126.png",
+  "name": "黄瓜（bountiful）",
+  "ingredient": "cucumber",
+  "tier": "bountiful"
+ },
+ "120127": {
+  "file": "120127.png",
+  "name": "黄瓜（dreamcrown）",
+  "ingredient": "cucumber",
+  "tier": "dreamcrown"
+ },
+ "120134": {
+  "file": "120134.png"
+ },
+ "120136": {
+  "file": "120136.png"
+ },
+ "120137": {
+  "file": "120137.png",
+  "name": "胡萝卜（stunted）",
+  "ingredient": "carrot",
+  "tier": "stunted"
+ },
+ "120138": {
+  "file": "120138.png",
+  "name": "胡萝卜（normal）",
+  "ingredient": "carrot",
+  "tier": "normal"
+ },
+ "120139": {
+  "file": "120139.png",
+  "name": "胡萝卜（odd）",
+  "ingredient": "carrot",
+  "tier": "odd"
+ },
+ "120140": {
+  "file": "120140.png",
+  "name": "胡萝卜（bountiful）",
+  "ingredient": "carrot",
+  "tier": "bountiful"
+ },
+ "120141": {
+  "file": "120141.png",
+  "name": "胡萝卜（dreamcrown）",
+  "ingredient": "carrot",
+  "tier": "dreamcrown"
+ },
+ "120148": {
+  "file": "120148.png"
+ },
+ "120150": {
+  "file": "120150.png"
+ },
+ "120151": {
+  "file": "120151.png",
+  "name": "茄子（stunted）",
+  "ingredient": "eggplant",
+  "tier": "stunted"
+ },
+ "120152": {
+  "file": "120152.png",
+  "name": "茄子（normal）",
+  "ingredient": "eggplant",
+  "tier": "normal"
+ },
+ "120153": {
+  "file": "120153.png",
+  "name": "茄子（odd）",
+  "ingredient": "eggplant",
+  "tier": "odd"
+ },
+ "120154": {
+  "file": "120154.png",
+  "name": "茄子（bountiful）",
+  "ingredient": "eggplant",
+  "tier": "bountiful"
+ },
+ "120155": {
+  "file": "120155.png",
+  "name": "茄子（dreamcrown）",
+  "ingredient": "eggplant",
+  "tier": "dreamcrown"
+ },
+ "120162": {
+  "file": "120162.png"
+ },
+ "120164": {
+  "file": "120164.png"
+ },
+ "120165": {
+  "file": "120165.png",
+  "name": "大蒜（stunted）",
+  "ingredient": "garlic",
+  "tier": "stunted"
+ },
+ "120166": {
+  "file": "120166.png",
+  "name": "大蒜（normal）",
+  "ingredient": "garlic",
+  "tier": "normal"
+ },
+ "120167": {
+  "file": "120167.png",
+  "name": "大蒜（odd）",
+  "ingredient": "garlic",
+  "tier": "odd"
+ },
+ "120168": {
+  "file": "120168.png",
+  "name": "大蒜（bountiful）",
+  "ingredient": "garlic",
+  "tier": "bountiful"
+ },
+ "120169": {
+  "file": "120169.png",
+  "name": "大蒜（dreamcrown）",
+  "ingredient": "garlic",
+  "tier": "dreamcrown"
+ },
+ "120176": {
+  "file": "120176.png"
+ },
+ "120178": {
+  "file": "120178.png"
+ },
+ "120179": {
+  "file": "120179.png",
+  "name": "火龙果（stunted）",
+  "ingredient": "dragon-fruit",
+  "tier": "stunted"
+ },
+ "120180": {
+  "file": "120180.png",
+  "name": "火龙果（normal）",
+  "ingredient": "dragon-fruit",
+  "tier": "normal"
+ },
+ "120181": {
+  "file": "120181.png",
+  "name": "火龙果（odd）",
+  "ingredient": "dragon-fruit",
+  "tier": "odd"
+ },
+ "120182": {
+  "file": "120182.png",
+  "name": "火龙果（bountiful）",
+  "ingredient": "dragon-fruit",
+  "tier": "bountiful"
+ },
+ "120183": {
+  "file": "120183.png",
+  "name": "火龙果（dreamcrown）",
+  "ingredient": "dragon-fruit",
+  "tier": "dreamcrown"
+ },
+ "120190": {
+  "file": "120190.png"
+ },
+ "120206": {
+  "file": "120206.png"
+ },
+ "120207": {
+  "file": "120207.png",
+  "name": "蓝莓（stunted）",
+  "ingredient": "blueberry",
+  "tier": "stunted"
+ },
+ "120208": {
+  "file": "120208.png",
+  "name": "蓝莓（normal）",
+  "ingredient": "blueberry",
+  "tier": "normal"
+ },
+ "120209": {
+  "file": "120209.png",
+  "name": "蓝莓（odd）",
+  "ingredient": "blueberry",
+  "tier": "odd"
+ },
+ "120210": {
+  "file": "120210.png",
+  "name": "蓝莓（bountiful）",
+  "ingredient": "blueberry",
+  "tier": "bountiful"
+ },
+ "120211": {
+  "file": "120211.png",
+  "name": "蓝莓（dreamcrown）",
+  "ingredient": "blueberry",
+  "tier": "dreamcrown"
+ },
+ "120218": {
+  "file": "120218.png"
+ }
+}

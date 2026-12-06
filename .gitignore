@@ -1,0 +1,48 @@
+# ── 运行时（从 MaaPetit 拷来的，AGPL-3.0，体积 340MB，不进仓库）──
+runtime/
+_full_mp/
+_unused/
+
+# ── 打包产物 ──
+dist/
+build/
+*.spec
+bin/
+
+# ── 调试 / 截图 / 日志（本机调试用，不该进仓库）──
+calib/
+debug/
+logs/
+tmp_*/
+*.png
+*.zip
+*.tar.gz
+*.7z
+
+# 素材放仓库（老大 2026-12-06 决定）：改代码的人 clone 下来就齐了
+!templates/**/*.png
+!app.ico
+!mushroom.ico
+
+# ── 训练数据（468MB 合成图，用 tools/make_train_data.py 现场生成）──
+data/train/icons/
+data/train/*.pth
+# 但训好的分类器要留（运行时要用）
+!data/train/icon_cls.onnx
+!data/train/icon_cls.onnx.data
+!data/train/icon_classes.json
+
+# ── 本机设置 / 备份 ──
+settings.json
+*.bak
+*.bak-*
+player-recipes.json
+__pycache__/
+*.pyc
+.pause.flag
+pause.flag
+
+# ── 系统垃圾 ──
+Thumbs.db
+desktop.ini
+.DS_Store

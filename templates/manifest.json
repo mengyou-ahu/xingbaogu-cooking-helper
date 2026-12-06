@@ -1,0 +1,599 @@
+{
+ "recipes": {
+  "r-b8875bbdc7a7": {
+   "file": "2010024_GameplayEntity_Cook_hexupingguocha_s.png",
+   "name": "和煦花果茶"
+  },
+  "r-e9f50a3697cf": {
+   "file": "2010026_GameplayEntity_Cook_fuyuguoguacha_s.png",
+   "name": "馥郁瓜果茶"
+  },
+  "r-d7096c85ad6f": {
+   "file": "2010065_GameplayEntity_Cook_jungutang_s.png",
+   "name": "菌菇汤"
+  },
+  "r-0b61c7c83fa4": {
+   "file": "2010027_GameplayEntity_Cook_shiyutang_s.png",
+   "name": "时鱼汤"
+  },
+  "r-a9771a069ad5": {
+   "file": "2010028_GameplayEntity_Cook_zhenghaixian_s.png",
+   "name": "蒸海鲜"
+  },
+  "r-c269dd8efeaf": {
+   "file": "2010030_GameplayEntity_Cook_yunpianzhou_s.png",
+   "name": "谷物粥"
+  },
+  "r-1bf80236a8f0": {
+   "file": "2010036_GameplayEntity_Cook_xiezhengxian_s.png",
+   "name": "炒蟹贝"
+  },
+  "r-07985a7e61bb": {
+   "file": "2010037_GameplayEntity_Cook_liangzaiyuxiatang_s.png",
+   "name": "靓仔鱼虾汤"
+  },
+  "r-b9e4ed51a4bd": {
+   "file": "2010041_GameplayEntity_Cook_junguxianyugeng_s.png",
+   "name": "菌菇鲜鱼羹"
+  },
+  "r-bc827169d0b1": {
+   "file": "2010042_GameplayEntity_Cook_haixiantang_s.png",
+   "name": "海鲜粥"
+  },
+  "r-9b66634a5100": {
+   "file": "2010046_GameplayEntity_Cook_tangzhifanqieyu_s.png",
+   "name": "汤汁番茄鱼"
+  },
+  "r-f68d0e4d80ae": {
+   "file": "2010076_GameplayEntity_Cook_haidanlongxiatang_s.png",
+   "name": "海胆龙虾汤"
+  },
+  "r-d2b45414d03c": {
+   "file": "2010029_GameplayEntity_Cook_chaoxianshu_s.png",
+   "name": "炒鲜蔬"
+  },
+  "r-b9a384d90bd5": {
+   "file": "2010032_GameplayEntity_Cook_xinyiluosongtang_s.png",
+   "name": "番茄龙虾汤"
+  },
+  "r-bde749c5c1c9": {
+   "file": "2010034_GameplayEntity_Cook_xiangyezhou_s.png",
+   "name": "乡野粥"
+  },
+  "r-70527eea2a58": {
+   "file": "2010039_GameplayEntity_Cook_shibeizhou_s.png",
+   "name": "拾贝粥"
+  },
+  "r-67d3d7e9f312": {
+   "file": "2010049_GameplayEntity_Cook_guoxiangyuhu_s.png",
+   "name": "果香鱼壶"
+  },
+  "r-cda8ceeba5d8": {
+   "file": "2010100_GameplayEntity_Cook_xuanlanguozhi_s.png",
+   "name": "绚烂果汁"
+  },
+  "r-c637a8886b25": {
+   "file": "2010102_GameplayEntity_Cook_tiantianmiguoniang_s.png",
+   "name": "恬恬米果酿"
+  },
+  "r-289d49a0237b": {
+   "file": "2010103_GameplayEntity_Cook_qingshuguozhi_s.png",
+   "name": "青蔬果汁"
+  },
+  "r-22aa29855bc8": {
+   "file": "2010108_GameplayEntity_Cook_ganshumilao_s.png",
+   "name": "甘蔬米酪"
+  },
+  "r-49e336dff6c5": {
+   "file": "2010501_GameplayEntity_Cook_haixiandapumian_s.png",
+   "name": "海鲜大铺面"
+  },
+  "r-91dad62ed3a0": {
+   "file": "2010505_GameplayEntity_Cook_nuannuanyangtangmian_s.png",
+   "name": "暖暖阳汤面"
+  },
+  "r-90e5471699db": {
+   "file": "2010507_GameplayEntity_Cook_xiangshuxiaomaimian_s.png",
+   "name": "乡蔬小麦面"
+  },
+  "r-16a3021ecba8": {
+   "file": "2010077_GameplayEntity_Cook_huluobodunrou_s.png",
+   "name": "胡萝卜炖肉"
+  },
+  "r-29660db968f3": {
+   "file": "2010104_GameplayEntity_Cook_mianmianmainai_s.png",
+   "name": "绵绵麦奶"
+  },
+  "r-6dfd348101d9": {
+   "file": "2010300_GameplayEntity_Cook_xiangsukaoyu_s.png",
+   "name": "果酥烤鱼"
+  },
+  "r-b803b863da36": {
+   "file": "2010302_GameplayEntity_Cook_guoxiangweiyuchuan_s.png",
+   "name": "菠香煨鱼串"
+  },
+  "r-28616ecd49dc": {
+   "file": "2010304_GameplayEntity_Cook_yuxiangjufan_s.png",
+   "name": "鱼香焗饭"
+  },
+  "r-21afda12e645": {
+   "file": "2010305_GameplayEntity_Cook_shufengkaoyu_s.png",
+   "name": "蔬风烤鱼"
+  },
+  "r-466ba47d87e7": {
+   "file": "2010309_GameplayEntity_Cook_haihuijufan_s.png",
+   "name": "海烩焗饭"
+  },
+  "r-3785d8799be2": {
+   "file": "2010311_GameplayEntity_Cook_chizhishuiguochuan_s.png",
+   "name": "炽汁多果烤串"
+  },
+  "r-454ac5d49e98": {
+   "file": "2010314_GameplayEntity_Cook_reqingguoshukaochuan_s.png",
+   "name": "蘑菇果蔬烤串"
+  },
+  "r-ad6916347072": {
+   "file": "2010315_GameplayEntity_Cook_maihongdangao_s.png",
+   "name": "麦烘蛋糕"
+  },
+  "r-083f4b42354e": {
+   "file": "2010318_GameplayEntity_Cook_kaomibuding_s.png",
+   "name": "烤米布丁"
+  },
+  "r-e8489fc682d8": {
+   "file": "2010503_GameplayEntity_Cook_qinliangshuiguomian_s.png",
+   "name": "沁凉水果面"
+  },
+  "r-fe8db86a7e7d": {
+   "file": "2010504_GameplayEntity_Cook_sishishuguotang_s.png",
+   "name": "四时蔬果汤"
+  },
+  "r-33ee0e0e09ce": {
+   "file": "2010064_GameplayEntity_Cook_shijinshaguo_s.png",
+   "name": "家常什锦砂锅"
+  },
+  "r-dfc3b42e0661": {
+   "file": "2040010_GameplayEntity_Cook_jiachangshijinyin_s.png",
+   "name": "家常什锦饮"
+  },
+  "r-b0c4757fa3fc": {
+   "file": "2040013_GameplayEntity_Cook_jiachangshijinshaokao_s.png",
+   "name": "家常什锦烧烤"
+  },
+  "r-ce59d7e4731c": {
+   "file": "2010066_GameplayEntity_Cook_zhenxishijinshaguo_s.png",
+   "name": "珍稀什锦砂锅"
+  },
+  "r-73c1293be8f4": {
+   "file": "2040011_GameplayEntity_Cook_zhenxishijinyin_s.png",
+   "name": "珍稀什锦饮"
+  },
+  "r-25f76662e646": {
+   "file": "2040014_GameplayEntity_Cook_zhenxishijinshaokao_s.png",
+   "name": "珍稀什锦烧烤"
+  },
+  "r-450248a33388": {
+   "file": "2010067_GameplayEntity_Cook_menghuanshijinshaguo_s.png",
+   "name": "梦幻什锦砂锅"
+  },
+  "r-1a3014f70ddb": {
+   "file": "2040015_GameplayEntity_Cook_menghuanshijinshaokao_s.png",
+   "name": "梦幻什锦烧烤"
+  },
+  "r-9dd94f2f8618": {
+   "file": "2040012_GameplayEntity_Cook_menghuanshijinyin_s.png",
+   "name": "梦幻什锦饮"
+  },
+  "r-6cf660e577c9": {
+   "file": "2010109_GameplayEntity_Cook_qingcuishucaizhi_s.png",
+   "name": "多彩萃蔬汁"
+  },
+  "r-ece9934a3fc5": {
+   "file": "2010307_GameplayEntity_Cook_guoxiangmankaochuan_s.png",
+   "name": "海岸风情烤串"
+  },
+  "r-c57ef6dcf29f": {
+   "file": "2010045_GameplayEntity_Cook_jingcaizhengyufan_s.png",
+   "name": "晶彩蒸鱼饭"
+  },
+  "r-99566aa8ad59": {
+   "file": "2010105_GameplayEntity_Cook_hexiamaixiangqu_s.png",
+   "name": "禾夏米麦奶"
+  },
+  "r-f93293bf1795": {
+   "file": "2010106_GameplayEntity_Cook_maishuruanruan_s.png",
+   "name": "珍蔬麦饮"
+  },
+  "r-12c54c94f1fe": {
+   "file": "2010301_GameplayEntity_Cook_yuzhikaohaixian_s.png",
+   "name": "炙鱼烤虾贝"
+  },
+  "r-84a895f107cc": {
+   "file": "2010303_GameplayEntity_Cook_zhayupisa_s.png",
+   "name": "番茄炸鱼披萨"
+  },
+  "r-1dedc826aad9": {
+   "file": "2010316_GameplayEntity_Cook_xiangmigao_s.png",
+   "name": "香米糕"
+  },
+  "r-1fb00a6596e4": {
+   "file": "2010101_GameplayEntity_Cook_tianmaiguozhi_s.png",
+   "name": "漫香果麦奶"
+  },
+  "r-16cde41de8e8": {
+   "file": "2010035_GameplayEntity_Cook_woyushoujuan_s.png",
+   "name": "握鱼大手卷"
+  },
+  "r-4037a456874f": {
+   "file": "2010053_GameplayEntity_Cook_banlanyutiaoxia_s.png",
+   "name": "裹裹虾炸鱼"
+  },
+  "r-349bf9dab68a": {
+   "file": "2010500_GameplayEntity_Cook_yupailamian_s.png",
+   "name": "鱼蔬大拉面"
+  },
+  "r-dbbae33a252a": {
+   "file": "2010025_GameplayEntity_Cook_tianguaxiangcha_s.png",
+   "name": "甜瓜珍色花茶"
+  },
+  "r-12fdc503796d": {
+   "file": "2010043_GameplayEntity_Cook_manmandahuicai_s.png",
+   "name": "满满大烩菜"
+  },
+  "r-1b45dcdba483": {
+   "file": "2010048_GameplayEntity_Cook_miguatangpai_s.png",
+   "name": "花香蜜瓜派"
+  },
+  "r-e9967dc46a66": {
+   "file": "2010052_GameplayEntity_Cook_xianduyutang_s.png",
+   "name": "鲜笃鱼汤"
+  },
+  "r-2bd031315e78": {
+   "file": "2010054_GameplayEntity_Cook_qingxiebaoyutang_s.png",
+   "name": "珍蟹腌笃鲜"
+  },
+  "r-7695f9c304af": {
+   "file": "2010078_GameplayEntity_Cook_qieqieleilafan_s.png",
+   "name": "茄茄擂辣饭"
+  },
+  "r-56dc6ebf5d0e": {
+   "file": "2010107_GameplayEntity_Cook_hexiaminiang_s.png",
+   "name": "禾夏果米酿"
+  },
+  "r-e7214b940946": {
+   "file": "2010119_GameplayEntity_Cook_tafaguoyibei_s.png",
+   "name": "塔法果一杯"
+  },
+  "r-a684b7383699": {
+   "file": "2010312_GameplayEntity_Cook_binfenguodangao_s.png",
+   "name": "草莓奶蛋糕"
+  },
+  "r-765233c699f2": {
+   "file": "2010317_GameplayEntity_Cook_tianyuanshuhuipisa_s.png",
+   "name": "田园蔬荟披萨"
+  },
+  "r-f27d5e67202d": {
+   "file": "2010502_GameplayEntity_Cook_xiarifengqingguo_s.png",
+   "name": "辣龙虾过海"
+  },
+  "r-3a56d254be27": {
+   "file": "2010033_GameplayEntity_Cook_guoshushala_s.png",
+   "name": "果蔬沙拉"
+  },
+  "r-de4450cb40d1": {
+   "file": "2010040_GameplayEntity_Cook_ciguohaidanxie_s.png",
+   "name": "刺锅海胆蒸蛋"
+  },
+  "r-72b72d4a4a14": {
+   "file": "2010047_GameplayEntity_Cook_jinxiuxiangshuyan_s.png",
+   "name": "梦幻锦绣香蔬宴"
+  },
+  "r-4e653861b1e1": {
+   "file": "2010050_GameplayEntity_Cook_shengyuyan_s.png",
+   "name": "梦幻双色升鱼筵"
+  },
+  "r-3ebacfd88cb5": {
+   "file": "2010055_GameplayEntity_Cook_qingzhuyuzhagu_s.png",
+   "name": "梦幻三仙过海鱼"
+  },
+  "r-6614a0390a39": {
+   "file": "2010061_GameplayEntity_Cook_qingguosancaihui_s.png",
+   "name": "番笋红宋汤"
+  },
+  "r-c2b32b61ed9b": {
+   "file": "2010306_GameplayEntity_Cook_kaohaixiandaka_s.png",
+   "name": "梦幻水果烤虾拼盘"
+  },
+  "r-4431d1f4f38c": {
+   "file": "2010308_GameplayEntity_Cook_meiweihaifengpisa_s.png",
+   "name": "美味海风披萨"
+  },
+  "r-ab58d29c856f": {
+   "file": "2010336_GameplayEntity_Cook_suanxiangliuxinnaimianbao_s.png",
+   "name": "蒜香流心奶面包"
+  },
+  "r-6e8a71d0c440": {
+   "file": "2010310_GameplayEntity_Cook_xiangshuzhihaixian_s.png",
+   "name": "梦幻奇迹蒜龙虾"
+  },
+  "r-bc79ab3a5b8b": {
+   "file": "2010031_GameplayEntity_Cook_xianfengyipinguo_s.png",
+   "name": "鲜风龙虾锅"
+  },
+  "r-268e1dc55b96": {
+   "file": "2010038_GameplayEntity_Cook_fengshoudaquanyan_s.png",
+   "name": "梦幻海岸虾鱼筵"
+  },
+  "r-554ecd7f12d8": {
+   "file": "2010044_GameplayEntity_Cook_shuiguolaofan_s.png",
+   "name": "多果流彩捞饭"
+  },
+  "r-bcd2e0d8bc63": {
+   "file": "2010051_GameplayEntity_Cook_badaohaiguyan_s.png",
+   "name": "梦幻海贝海鲜烩"
+  },
+  "r-8f946cab89ae": {
+   "file": "2010062_GameplayEntity_Cook_waipocaifan_s.png",
+   "name": "外婆菜饭"
+  },
+  "r-8616c48ad24e": {
+   "file": "2010063_GameplayEntity_Cook_senyuhuaizhuliaoli_s.png",
+   "name": "梦幻鱼鲜寿司"
+  },
+  "r-e40f072d01ed": {
+   "file": "2010313_GameplayEntity_Cook_xiangguozhengmigao_s.png",
+   "name": "三色果米糕"
+  },
+  "r-ebf315f76790": {
+   "file": "2010319_GameplayEntity_Cook_tianyuansujufan_s.png",
+   "name": "三色蔬焗饭"
+  },
+  "r-cfa0421d64a4": {
+   "file": "2010320_GameplayEntity_Cook_shilingkaoshu_s.png",
+   "name": "时蔬烧烤派对"
+  },
+  "r-6c4abcb53f77": {
+   "file": "2010506_GameplayEntity_Cook_niangaotangmian_s.png",
+   "name": "年糕蔬菇面"
+  },
+  "r-9c6e515375a1": {
+   "file": "2010084_GameplayEntity_Cook_menghuanjinyumantangfan_s.png",
+   "name": "梦幻金玉满堂饭"
+  },
+  "r-a1c7398f23da": {
+   "file": "2010328_GameplayEntity_Cook_menghuancaomeinaidangao_s.png",
+   "name": "梦幻草莓奶蛋糕"
+  },
+  "r-71a943ba310c": {
+   "file": "2010334_GameplayEntity_Cook_menghuanxingmeimanyoupai_s.png",
+   "name": "梦幻星莓漫游派"
+  },
+  "r-5dba35cffa2c": {
+   "file": "2010508_GameplayEntity_Cook_menghuanfanqietangzhimian_s.png",
+   "name": "梦幻番茄汤汁面"
+  },
+  "r-b92941abfb23": {
+   "file": "2010056_GameplayEntity_Cook_zhuxiangpingguobinpin_s.png",
+   "name": "竹香苹果冰"
+  },
+  "r-d62076b22c69": {
+   "file": "2010057_GameplayEntity_Cook_dujiaoxianmimianbao_s.png",
+   "name": "独角仙米面包"
+  },
+  "r-dcf83604125d": {
+   "file": "2010059_GameplayEntity_Cook_dongchongxiacaobao_s.png",
+   "name": "冬虫夏草煲"
+  },
+  "r-1a18074e9fe3": {
+   "file": "2010068_GameplayEntity_Cook_kalahongzhidunrou_s.png",
+   "name": "卡拉红汁炖肉"
+  },
+  "r-0ac3a9a72839": {
+   "file": "2010321_GameplayEntity_Cook_luyingfangbiankaoyu_s.png",
+   "name": "露营方便烤鱼"
+  },
+  "r-0cf32eb61330": {
+   "file": "2010069_GameplayEntity_Cook_tianbingguocha_s.png",
+   "name": "甜饼果茶"
+  },
+  "r-d96545f4a4a2": {
+   "file": "2010322_GameplayEntity_Cook_yunduoxiaobinggan_s.png",
+   "name": "云朵小饼干"
+  },
+  "r-70f4526726f9": {
+   "file": "2010323_GameplayEntity_Cook_baiguotiantianquan_s.png",
+   "name": "百果甜甜圈"
+  },
+  "r-9f59fa55fd81": {
+   "file": "2010058_GameplayEntity_Cook_hongzhadagurou_s.png",
+   "name": "轰炸大菇肉"
+  },
+  "r-c47bf578cc65": {
+   "file": "2010075_GameplayEntity_Cook_disanxian_s.png",
+   "name": "地三鲜"
+  },
+  "r-aaf2819989b0": {
+   "file": "2010097_GameplayEntity_Cook_chengxiangtaobao_s.png",
+   "name": "橙香桃包"
+  },
+  "r-de034dee358b": {
+   "file": "2010098_GameplayEntity_Cook_banlantaobao_s.png",
+   "name": "斑斓桃包"
+  },
+  "r-067f625bf09b": {
+   "file": "2010099_GameplayEntity_Cook_zishutaobao_s.png",
+   "name": "蓝莓桃包"
+  },
+  "r-57666756e0c8": {
+   "file": "2010116_GameplayEntity_Cook_menghuanbaixiangyimanbei_s.png",
+   "name": "梦幻百香溢满杯"
+  },
+  "r-91f9a8169c02": {
+   "file": "2010326_GameplayEntity_Cook_hongsuijiangtaobao_s.png",
+   "name": "红穗绛桃包"
+  },
+  "r-a228136ae9c5": {
+   "file": "2010337_GameplayEntity_Cook_xianmeimuxuedangao_s.png",
+   "name": "鲜莓慕雪蛋糕"
+  },
+  "r-be110b821771": {
+   "file": "2010338_GameplayEntity_Cook_yangguangbobodangao_s.png",
+   "name": "阳光菠菠蛋糕"
+  },
+  "r-b81c88b52b68": {
+   "file": "2010339_GameplayEntity_Cook_yuanxiangchunmaidangao_s.png",
+   "name": "原香醇麦蛋糕"
+  },
+  "r-c746a4ffb9fb": {
+   "file": "2010074_GameplayEntity_Cook_boluohuifan_s.png",
+   "name": "菠萝烩饭"
+  },
+  "r-2b19ba99df09": {
+   "file": "2010079_GameplayEntity_Cook_jiankangjinyushala_s.png",
+   "name": "健康金玉沙拉"
+  },
+  "r-b0c155ef3e54": {
+   "file": "2010080_GameplayEntity_Cook_meiguobanbanwan_s.png",
+   "name": "莓果拌拌碗"
+  },
+  "r-9fe7b1b20e04": {
+   "file": "2010081_GameplayEntity_Cook_menghuanhaidanconglinyan_s.png",
+   "name": "梦幻海胆丛林筵"
+  },
+  "r-1b32ecdda359": {
+   "file": "2010082_GameplayEntity_Cook_menghuanhuluobonongtang_s.png",
+   "name": "梦幻胡萝卜浓汤"
+  },
+  "r-25cbdf75e7f0": {
+   "file": "2010083_GameplayEntity_Cook_menghuanqiexiangwanziyan_s.png",
+   "name": "梦幻茄鲞丸子宴"
+  },
+  "r-27c94844cd0f": {
+   "file": "2010085_GameplayEntity_Cook_menghuanjuanxinxianchunjuan_s.png",
+   "name": "梦幻卷心仙春卷"
+  },
+  "r-1b505dc7bdfc": {
+   "file": "2010086_GameplayEntity_Cook_menghuanqiangbaolaxianfan_s.png",
+   "name": "梦幻炝爆辣鲜饭"
+  },
+  "r-5e6b7ebd2928": {
+   "file": "2010087_GameplayEntity_Cook_menghuanquanjiafutake_s.png",
+   "name": "梦幻全家福塔可"
+  },
+  "r-bbe0bc7a6fa5": {
+   "file": "2010088_GameplayEntity_Cook_menghuanshushenshala_s.png",
+   "name": "梦幻舒身沙拉"
+  },
+  "r-d9f5398ce485": {
+   "file": "2010089_GameplayEntity_Cook_menghuansuanlaxieroubao_s.png",
+   "name": "梦幻蒜辣蟹肉煲"
+  },
+  "r-d32d3dd2f52f": {
+   "file": "2010090_GameplayEntity_Cook_qiakabeigeng_s.png",
+   "name": "恰卡贝羹"
+  },
+  "r-34f6eb5165fd": {
+   "file": "2010091_GameplayEntity_Cook_roubingzhengdan_s.png",
+   "name": "肉饼蒸蛋"
+  },
+  "r-8214ae404c06": {
+   "file": "2010092_GameplayEntity_Cook_shashajianglajuanbing_s.png",
+   "name": "莎莎酱辣卷饼"
+  },
+  "r-5f36b84fad3b": {
+   "file": "2010093_GameplayEntity_Cook_shushantudouni_s.png",
+   "name": "蔬山土豆泥"
+  },
+  "r-66674af74d97": {
+   "file": "2010094_GameplayEntity_Cook_tianranshala_s.png",
+   "name": "天然沙拉"
+  },
+  "r-38848be13d21": {
+   "file": "2010095_GameplayEntity_Cook_wuxianjuanxinnuantangguo_s.png",
+   "name": "无限卷心暖汤锅"
+  },
+  "r-e9cc166c2dca": {
+   "file": "2010096_GameplayEntity_Cook_xianguoleshahaixian_s.png",
+   "name": "鲜果叻沙海鲜"
+  },
+  "r-970fc0747a07": {
+   "file": "2010111_GameplayEntity_Cook_hexiaguoyibei_s.png",
+   "name": "禾夏果一杯"
+  },
+  "r-aeeff2d51798": {
+   "file": "2010112_GameplayEntity_Cook_huaguoguanguannai_s.png",
+   "name": "花果罐罐奶"
+  },
+  "r-4f0535beb7e8": {
+   "file": "2010113_GameplayEntity_Cook_huolongguomanglaolao_s.png",
+   "name": "火龙果芒酪酪"
+  },
+  "r-58de9df720b2": {
+   "file": "2010114_GameplayEntity_Cook_liehuoluoluo_s.png",
+   "name": "烈火萝萝"
+  },
+  "r-791dd7c3f2e9": {
+   "file": "2010115_GameplayEntity_Cook_meimeihuaru_s.png",
+   "name": "莓莓花乳"
+  },
+  "r-a1b3411a7003": {
+   "file": "2010117_GameplayEntity_Cook_menghuantianmeitianmengzhi_s.png",
+   "name": "梦幻甜瓜莓梦汁"
+  },
+  "r-46414cc7d4ca": {
+   "file": "2010118_GameplayEntity_Cook_shuguoyihaopaidui_s.png",
+   "name": "树果一号派对"
+  },
+  "r-892a1279efa1": {
+   "file": "2010324_GameplayEntity_Cook_fanqiekaoshubing_s.png",
+   "name": "番茄烤薯饼"
+  },
+  "r-3591876e4887": {
+   "file": "2010325_GameplayEntity_Cook_guoweibaomihua_s.png",
+   "name": "果味爆米花"
+  },
+  "r-5c2097b38737": {
+   "file": "2010327_GameplayEntity_Cook_lanmeihourusongbing_s.png",
+   "name": "蓝莓厚乳松饼"
+  },
+  "r-1732b17eaca8": {
+   "file": "2010329_GameplayEntity_Cook_menghuanchongjitudoupai_s.png",
+   "name": "梦幻冲击土豆派"
+  },
+  "r-ef86757f4eef": {
+   "file": "2010330_GameplayEntity_Cook_menghuanliuxinboluota_s.png",
+   "name": "梦幻流心菠萝挞"
+  },
+  "r-f0841c9677af": {
+   "file": "2010331_GameplayEntity_Cook_menghuanliuxinhuodangao_s.png",
+   "name": "梦幻流心火蛋糕"
+  },
+  "r-20525dc833a8": {
+   "file": "2010332_GameplayEntity_Cook_menghuanmaiqiancenghanbao_s.png",
+   "name": "梦幻麦千层汉堡"
+  },
+  "r-fae42f2c3c73": {
+   "file": "2010333_GameplayEntity_Cook_menghuansuanronghaixianka_s.png",
+   "name": "梦幻蒜蓉海鲜咖"
+  },
+  "r-d5f86658efad": {
+   "file": "2010335_GameplayEntity_Cook_sucuiqiehe_s.png",
+   "name": "酥脆茄盒"
+  },
+  "r-bfe9a3dfaaae": {
+   "file": "2010341_GameplayEntity_Cook_youlinqingshengdangao_s.png",
+   "name": "庆祝时刻蛋糕"
+  }
+ },
+ "utensils": {
+  "pot": {
+   "file": "2000021_GameplayEntity_Cook_zhuguo_s.png"
+  },
+  "oven": {
+   "file": "2000022_GameplayEntity_Cook_kaoxiang_s.png"
+  },
+  "juicer": {
+   "file": "2000023_GameplayEntity_Cook_zhazhiji_s.png"
+  }
+ }
+}

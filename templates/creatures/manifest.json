@@ -1,0 +1,2221 @@
+{
+ "41009": {
+  "file": "41009.png",
+  "name": "红纹刺鳅",
+  "kind": "fish",
+  "habitat": "lowlake",
+  "price": 35
+ },
+ "41010": {
+  "file": "41010.png",
+  "name": "玫瑰鿕",
+  "kind": "fish",
+  "habitat": "lowlake",
+  "price": 37
+ },
+ "41016": {
+  "file": "41016.png",
+  "name": "哲罗鲑",
+  "kind": "fish",
+  "habitat": "highlake",
+  "price": 220
+ },
+ "41024": {
+  "file": "41024.png",
+  "name": "香鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 16
+ },
+ "41049": {
+  "file": "41049.png",
+  "name": "红绿灯鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 37
+ },
+ "41051": {
+  "file": "41051.png",
+  "name": "暗雷龙",
+  "kind": "fish",
+  "habitat": "highlake",
+  "price": 180
+ },
+ "41067": {
+  "file": "41067.png",
+  "name": "蓝刀鱼",
+  "kind": "fish",
+  "habitat": "highlake",
+  "price": 16
+ },
+ "41068": {
+  "file": "41068.png",
+  "name": "亚东鲑",
+  "kind": "fish",
+  "habitat": "waterfall",
+  "price": 170
+ },
+ "41252": {
+  "file": "41252.png",
+  "name": "金翅雀鲷",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 16
+ },
+ "41257": {
+  "file": "41257.png",
+  "name": "宅泥鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 38
+ },
+ "41260": {
+  "file": "41260.png",
+  "name": "松毬鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 30
+ },
+ "41265": {
+  "file": "41265.png",
+  "name": "烛光鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 44
+ },
+ "41266": {
+  "file": "41266.png",
+  "name": "黄身海猪鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 38
+ },
+ "41269": {
+  "file": "41269.png",
+  "name": "红薄荷神仙鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 190
+ },
+ "41278": {
+  "file": "41278.png",
+  "name": "革鲹",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 38
+ },
+ "41279": {
+  "file": "41279.png",
+  "name": "黄金蝶鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 156
+ },
+ "41293": {
+  "file": "41293.png",
+  "name": "皇帝星斑",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 162
+ },
+ "41004": {
+  "file": "41004.png",
+  "name": "斑腰单孔鲀",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 37
+ },
+ "41005": {
+  "file": "41005.png",
+  "name": "金球鲀",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 37
+ },
+ "41077": {
+  "file": "41077.png",
+  "name": "鳇鱼",
+  "kind": "fish",
+  "habitat": "lowlake",
+  "price": 197
+ },
+ "41079": {
+  "file": "41079.png",
+  "name": "巨骨舌鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 153
+ },
+ "41080": {
+  "file": "41080.png",
+  "name": "樱鳟",
+  "kind": "fish",
+  "habitat": "waterfall",
+  "price": 37
+ },
+ "41081": {
+  "file": "41081.png",
+  "name": "翡翠斑马鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 43
+ },
+ "41083": {
+  "file": "41083.png",
+  "name": "暗纹东方鲀",
+  "kind": "fish",
+  "habitat": "highlake",
+  "price": 16
+ },
+ "41084": {
+  "file": "41084.png",
+  "name": "鲫鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 17
+ },
+ "41085": {
+  "file": "41085.png",
+  "name": "鳄雀鳝",
+  "kind": "fish",
+  "habitat": "highlake",
+  "price": 152
+ },
+ "41086": {
+  "file": "41086.png",
+  "name": "彩虹鱥",
+  "kind": "fish",
+  "habitat": "highlake",
+  "price": 40
+ },
+ "41087": {
+  "file": "41087.png",
+  "name": "闪光银板",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 36
+ },
+ "41088": {
+  "file": "41088.png",
+  "name": "糖果斑点鳅",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 39
+ },
+ "41298": {
+  "file": "41298.png",
+  "name": "鳕鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 43
+ },
+ "41299": {
+  "file": "41299.png",
+  "name": "虎河鲀",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 33
+ },
+ "41300": {
+  "file": "41300.png",
+  "name": "彩虹仙女龙鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 206
+ },
+ "41301": {
+  "file": "41301.png",
+  "name": "小鳞犬牙鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 34
+ },
+ "41302": {
+  "file": "41302.png",
+  "name": "海草龙鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 184
+ },
+ "41303": {
+  "file": "41303.png",
+  "name": "黄脚立",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 15
+ },
+ "41304": {
+  "file": "41304.png",
+  "name": "赤魟",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 36
+ },
+ "41305": {
+  "file": "41305.png",
+  "name": "云纹蛇鳝",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 34
+ },
+ "41307": {
+  "file": "41307.png",
+  "name": "翻车鲀",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 182
+ },
+ "41309": {
+  "file": "41309.png",
+  "name": "东星斑",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 33
+ },
+ "41012": {
+  "file": "41012.png",
+  "name": "青鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 16
+ },
+ "41015": {
+  "file": "41015.png",
+  "name": "白云金丝鱼",
+  "kind": "fish",
+  "habitat": "lowlake",
+  "price": 31
+ },
+ "41048": {
+  "file": "41048.png",
+  "name": "水虎鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 16
+ },
+ "41050": {
+  "file": "41050.png",
+  "name": "地图鱼",
+  "kind": "fish",
+  "habitat": "lowlake",
+  "price": 40
+ },
+ "41264": {
+  "file": "41264.png",
+  "name": "花鮨",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 45
+ },
+ "41268": {
+  "file": "41268.png",
+  "name": "蓝带荷包鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 16
+ },
+ "41277": {
+  "file": "41277.png",
+  "name": "鳀鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 16
+ },
+ "41280": {
+  "file": "41280.png",
+  "name": "红点石斑鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 36
+ },
+ "43073": {
+  "file": "43073.png",
+  "name": "油画海扇蛤",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 65
+ },
+ "43075": {
+  "file": "43075.png",
+  "name": "椰子螺",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 220
+ },
+ "43076": {
+  "file": "43076.png",
+  "name": "紫礁螯虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 173
+ },
+ "43077": {
+  "file": "43077.png",
+  "name": "草莓蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 59
+ },
+ "43079": {
+  "file": "43079.png",
+  "name": "美味优游蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 23
+ },
+ "43080": {
+  "file": "43080.png",
+  "name": "海螯虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43083": {
+  "file": "43083.png",
+  "name": "海菠萝",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 25
+ },
+ "43090": {
+  "file": "43090.png",
+  "name": "红星梭子蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43091": {
+  "file": "43091.png",
+  "name": "普通黄道蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43092": {
+  "file": "43092.png",
+  "name": "断沟龙虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 220
+ },
+ "43093": {
+  "file": "43093.png",
+  "name": "绿岩龙虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 197
+ },
+ "43094": {
+  "file": "43094.png",
+  "name": "眼斑龙虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 228
+ },
+ "43095": {
+  "file": "43095.png",
+  "name": "清白招潮蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 58
+ },
+ "43096": {
+  "file": "43096.png",
+  "name": "长矛龙虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43001": {
+  "file": "43001.png",
+  "name": "豆形拳蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43016": {
+  "file": "43016.png",
+  "name": "医生虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 59
+ },
+ "43024": {
+  "file": "43024.png",
+  "name": "皮皮虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 25
+ },
+ "43025": {
+  "file": "43025.png",
+  "name": "绿海胆",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43027": {
+  "file": "43027.png",
+  "name": "杂色龙虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 220
+ },
+ "43031": {
+  "file": "43031.png",
+  "name": "蜜蜂虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 51
+ },
+ "43033": {
+  "file": "43033.png",
+  "name": "蓝巨海菊蛤",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 225
+ },
+ "43056": {
+  "file": "43056.png",
+  "name": "海葵岩虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43058": {
+  "file": "43058.png",
+  "name": "女神鸟尾蛤",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 194
+ },
+ "43085": {
+  "file": "43085.png",
+  "name": "蓝龙虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43086": {
+  "file": "43086.png",
+  "name": "竹蛏",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 25
+ },
+ "43087": {
+  "file": "43087.png",
+  "name": "博比特虫",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 191
+ },
+ "43088": {
+  "file": "43088.png",
+  "name": "十三齿琴虾蛄",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43089": {
+  "file": "43089.png",
+  "name": "骷髅熊猫海鞘",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 220
+ },
+ "43005": {
+  "file": "43005.png",
+  "name": "锦绣龙虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 277
+ },
+ "43026": {
+  "file": "43026.png",
+  "name": "红斑新岩瓷蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 203
+ },
+ "43052": {
+  "file": "43052.png",
+  "name": "红石蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 69
+ },
+ "43053": {
+  "file": "43053.png",
+  "name": "玫瑰龙虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 51
+ },
+ "44068": {
+  "file": "44068.png",
+  "name": "黑丽翅蜻",
+  "kind": "insect",
+  "habitat": "river",
+  "price": 42
+ },
+ "44098": {
+  "file": "44098.png",
+  "name": "银目天蚕蛾",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 35
+ },
+ "44118": {
+  "file": "44118.png",
+  "name": "红星蓝弄蝶",
+  "kind": "insect",
+  "habitat": "meadow",
+  "price": 184
+ },
+ "44121": {
+  "file": "44121.png",
+  "name": "长喙天蛾",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 16
+ },
+ "44122": {
+  "file": "44122.png",
+  "name": "木星鼠妇",
+  "kind": "insect",
+  "habitat": "ore",
+  "price": 37
+ },
+ "44123": {
+  "file": "44123.png",
+  "name": "小丑鼠妇",
+  "kind": "insect",
+  "habitat": "ore",
+  "price": 33
+ },
+ "44125": {
+  "file": "44125.png",
+  "name": "猩红蜻蜓",
+  "kind": "insect",
+  "habitat": "river",
+  "price": 16
+ },
+ "44126": {
+  "file": "44126.png",
+  "name": "黑蜂",
+  "kind": "insect",
+  "habitat": "flowers",
+  "price": 16
+ },
+ "44127": {
+  "file": "44127.png",
+  "name": "蛛蜂",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 37
+ },
+ "44128": {
+  "file": "44128.png",
+  "name": "雪人鼠妇",
+  "kind": "insect",
+  "habitat": "ore",
+  "price": 41
+ },
+ "44129": {
+  "file": "44129.png",
+  "name": "矮酸臭蚁",
+  "kind": "insect",
+  "habitat": "meadow",
+  "price": 37
+ },
+ "44130": {
+  "file": "44130.png",
+  "name": "红翡翠球马陆",
+  "kind": "insect",
+  "habitat": "ore",
+  "price": 157
+ },
+ "44132": {
+  "file": "44132.png",
+  "name": "亮朽木甲",
+  "kind": "insect",
+  "habitat": "meadow",
+  "price": 180
+ },
+ "44133": {
+  "file": "44133.png",
+  "name": "染雪毒蛾",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 37
+ },
+ "44138": {
+  "file": "44138.png",
+  "name": "细黄胡蜂",
+  "kind": "insect",
+  "habitat": "flowers",
+  "price": 38
+ },
+ "44139": {
+  "file": "44139.png",
+  "name": "波纹扁角叶甲",
+  "kind": "insect",
+  "habitat": "bushland",
+  "price": 35
+ },
+ "44140": {
+  "file": "44140.png",
+  "name": "臭巨山蚁",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 199
+ },
+ "44056": {
+  "file": "44056.png",
+  "name": "兰花螳螂",
+  "kind": "insect",
+  "habitat": "bushland",
+  "price": 194
+ },
+ "44058": {
+  "file": "44058.png",
+  "name": "蜜蜂",
+  "kind": "insect",
+  "habitat": "flowers",
+  "price": 36
+ },
+ "44059": {
+  "file": "44059.png",
+  "name": "虎纹剑尾凤蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 33
+ },
+ "44060": {
+  "file": "44060.png",
+  "name": "夹竹桃天蛾",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 34
+ },
+ "44063": {
+  "file": "44063.png",
+  "name": "绿罗花金龟",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 16
+ },
+ "44065": {
+  "file": "44065.png",
+  "name": "鹤顶粉蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 16
+ },
+ "44070": {
+  "file": "44070.png",
+  "name": "咖啡透翅天蛾",
+  "kind": "insect",
+  "habitat": "flowers",
+  "price": 45
+ },
+ "44071": {
+  "file": "44071.png",
+  "name": "麋鹿鬼艳锹",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 40
+ },
+ "44072": {
+  "file": "44072.png",
+  "name": "彩艳吉丁虫",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 35
+ },
+ "44075": {
+  "file": "44075.png",
+  "name": "电蛱蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 122
+ },
+ "44076": {
+  "file": "44076.png",
+  "name": "嘉翠蛱蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 133
+ },
+ "44077": {
+  "file": "44077.png",
+  "name": "长尾大蚕蛾",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 153
+ },
+ "44085": {
+  "file": "44085.png",
+  "name": "光明女神闪蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 185
+ },
+ "44086": {
+  "file": "44086.png",
+  "name": "月亮蛾",
+  "kind": "insect",
+  "habitat": "flowers",
+  "price": 36
+ },
+ "44095": {
+  "file": "44095.png",
+  "name": "玉带蜻",
+  "kind": "insect",
+  "habitat": "river",
+  "price": 39
+ },
+ "44097": {
+  "file": "44097.png",
+  "name": "宽缘窗萤",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 36
+ },
+ "44113": {
+  "file": "44113.png",
+  "name": "荨麻蛱蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 17
+ },
+ "44055": {
+  "file": "44055.png",
+  "name": "螳螂",
+  "kind": "insect",
+  "habitat": "bushland",
+  "price": 18
+ },
+ "44074": {
+  "file": "44074.png",
+  "name": "曙凤蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 180
+ },
+ "44084": {
+  "file": "44084.png",
+  "name": "六星步甲",
+  "kind": "insect",
+  "habitat": "meadow",
+  "price": 16
+ },
+ "44087": {
+  "file": "44087.png",
+  "name": "太阳蛾",
+  "kind": "insect",
+  "habitat": "flowers",
+  "price": 32
+ },
+ "44099": {
+  "file": "44099.png",
+  "name": "蜂鸟鹰蛾",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 159
+ },
+ "44114": {
+  "file": "44114.png",
+  "name": "肥角锹甲",
+  "kind": "insect",
+  "habitat": "meadow",
+  "price": 16
+ },
+ "44119": {
+  "file": "44119.png",
+  "name": "萨维奇锯锹",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 169
+ },
+ "44120": {
+  "file": "44120.png",
+  "name": "蜣螂",
+  "kind": "insect",
+  "habitat": "meadow",
+  "price": 16
+ },
+ "41001": {
+  "file": "41001.png",
+  "name": "三色锦鲤",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 35
+ },
+ "41020": {
+  "file": "41020.png",
+  "name": "彩虹鲷",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 16
+ },
+ "41021": {
+  "file": "41021.png",
+  "name": "黄金鳉",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 39
+ },
+ "41022": {
+  "file": "41022.png",
+  "name": "青竹鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 41
+ },
+ "41023": {
+  "file": "41023.png",
+  "name": "小盾鳢",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 167
+ },
+ "41064": {
+  "file": "41064.png",
+  "name": "费氏舌鳎",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 146
+ },
+ "41066": {
+  "file": "41066.png",
+  "name": "彩虹雷龙",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 160
+ },
+ "41119": {
+  "file": "41119.png",
+  "name": "大头蚓鳗",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 185
+ },
+ "41271": {
+  "file": "41271.png",
+  "name": "小黄鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 16
+ },
+ "41272": {
+  "file": "41272.png",
+  "name": "青点鹦嘴鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 37
+ },
+ "41273": {
+  "file": "41273.png",
+  "name": "横带唇鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 40
+ },
+ "41274": {
+  "file": "41274.png",
+  "name": "甲尻鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 37
+ },
+ "41275": {
+  "file": "41275.png",
+  "name": "豹纹魟",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 122
+ },
+ "41289": {
+  "file": "41289.png",
+  "name": "蓝鳍金枪鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 185
+ },
+ "41290": {
+  "file": "41290.png",
+  "name": "香拟花鮨",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 180
+ },
+ "41292": {
+  "file": "41292.png",
+  "name": "多宝鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 14
+ },
+ "41002": {
+  "file": "41002.png",
+  "name": "草鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 14
+ },
+ "41003": {
+  "file": "41003.png",
+  "name": "虹鳟",
+  "kind": "fish",
+  "habitat": "highlake",
+  "price": 38
+ },
+ "41006": {
+  "file": "41006.png",
+  "name": "食蚊鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 15
+ },
+ "41007": {
+  "file": "41007.png",
+  "name": "一眉道人鱼",
+  "kind": "fish",
+  "habitat": "lowlake",
+  "price": 43
+ },
+ "41008": {
+  "file": "41008.png",
+  "name": "红月雷龙",
+  "kind": "fish",
+  "habitat": "waterfall",
+  "price": 180
+ },
+ "41011": {
+  "file": "41011.png",
+  "name": "太阳鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 36
+ },
+ "41013": {
+  "file": "41013.png",
+  "name": "青鳉",
+  "kind": "fish",
+  "habitat": "lowlake",
+  "price": 38
+ },
+ "41014": {
+  "file": "41014.png",
+  "name": "阴影钝鲈",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 39
+ },
+ "41017": {
+  "file": "41017.png",
+  "name": "金鳟",
+  "kind": "fish",
+  "habitat": "highlake",
+  "price": 180
+ },
+ "41018": {
+  "file": "41018.png",
+  "name": "红鲑",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 130
+ },
+ "41019": {
+  "file": "41019.png",
+  "name": "罗非鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 14
+ },
+ "41058": {
+  "file": "41058.png",
+  "name": "红钻吸鳅",
+  "kind": "fish",
+  "habitat": "highlake",
+  "price": 36
+ },
+ "41059": {
+  "file": "41059.png",
+  "name": "蛇仔鱼",
+  "kind": "fish",
+  "habitat": "waterfall",
+  "price": 16
+ },
+ "41060": {
+  "file": "41060.png",
+  "name": "鹿斑浅黄锦鲤",
+  "kind": "fish",
+  "habitat": "highlake",
+  "price": 34
+ },
+ "41061": {
+  "file": "41061.png",
+  "name": "马口鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 16
+ },
+ "41062": {
+  "file": "41062.png",
+  "name": "彩石鳑鲏",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 36
+ },
+ "41069": {
+  "file": "41069.png",
+  "name": "红纹鳜",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 38
+ },
+ "41070": {
+  "file": "41070.png",
+  "name": "花鳅",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 33
+ },
+ "41074": {
+  "file": "41074.png",
+  "name": "大马哈鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 33
+ },
+ "41075": {
+  "file": "41075.png",
+  "name": "池沼公鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 38
+ },
+ "41251": {
+  "file": "41251.png",
+  "name": "红衫鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 16
+ },
+ "41253": {
+  "file": "41253.png",
+  "name": "青衣鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 197
+ },
+ "41254": {
+  "file": "41254.png",
+  "name": "银鲳",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 16
+ },
+ "41255": {
+  "file": "41255.png",
+  "name": "花尾燕魟",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 177
+ },
+ "41256": {
+  "file": "41256.png",
+  "name": "蓝唐王鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 44
+ },
+ "41258": {
+  "file": "41258.png",
+  "name": "黑带软棘鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 31
+ },
+ "41259": {
+  "file": "41259.png",
+  "name": "月亮鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 189
+ },
+ "41261": {
+  "file": "41261.png",
+  "name": "主刺盖鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 37
+ },
+ "41262": {
+  "file": "41262.png",
+  "name": "大黄鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 38
+ },
+ "41263": {
+  "file": "41263.png",
+  "name": "沙丁鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 15
+ },
+ "41267": {
+  "file": "41267.png",
+  "name": "美丽月蝶鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 189
+ },
+ "41270": {
+  "file": "41270.png",
+  "name": "鲑鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 14
+ },
+ "41285": {
+  "file": "41285.png",
+  "name": "箱鲀",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 38
+ },
+ "41286": {
+  "file": "41286.png",
+  "name": "遮目鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 16
+ },
+ "41287": {
+  "file": "41287.png",
+  "name": "小丑鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 36
+ },
+ "41288": {
+  "file": "41288.png",
+  "name": "双带狐狸鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 40
+ },
+ "41052": {
+  "file": "41052.png",
+  "name": "黑珍珠鱂",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 33
+ },
+ "41053": {
+  "file": "41053.png",
+  "name": "帝王三间鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 37
+ },
+ "41054": {
+  "file": "41054.png",
+  "name": "草绳恐龙鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 173
+ },
+ "41055": {
+  "file": "41055.png",
+  "name": "蓝翼蓝珍珠",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 141
+ },
+ "41056": {
+  "file": "41056.png",
+  "name": "暴君银板",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 183
+ },
+ "41071": {
+  "file": "41071.png",
+  "name": "淡黑镊丽鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 16
+ },
+ "41072": {
+  "file": "41072.png",
+  "name": "七彩水晶旗",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 38
+ },
+ "41073": {
+  "file": "41073.png",
+  "name": "电光毒药灯",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 161
+ },
+ "41276": {
+  "file": "41276.png",
+  "name": "蓝刺尾鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 44
+ },
+ "41281": {
+  "file": "41281.png",
+  "name": "四线拉隆鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 38
+ },
+ "41282": {
+  "file": "41282.png",
+  "name": "黄鳍金枪鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 180
+ },
+ "41283": {
+  "file": "41283.png",
+  "name": "虹彩鹦嘴鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 168
+ },
+ "41284": {
+  "file": "41284.png",
+  "name": "鞭尾魟",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 180
+ },
+ "41295": {
+  "file": "41295.png",
+  "name": "弓纹刺盖鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 17
+ },
+ "41296": {
+  "file": "41296.png",
+  "name": "大牙斑鲆",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 14
+ },
+ "41297": {
+  "file": "41297.png",
+  "name": "角鳎",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 33
+ },
+ "41082": {
+  "file": "41082.png",
+  "name": "银鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 16
+ },
+ "41097": {
+  "file": "41097.png",
+  "name": "淡红墨头鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 20
+ },
+ "41098": {
+  "file": "41098.png",
+  "name": "薄荷炫彩灯鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 45
+ },
+ "41099": {
+  "file": "41099.png",
+  "name": "伯氏妊丽鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 37
+ },
+ "41100": {
+  "file": "41100.png",
+  "name": "雪丽旗鳉",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 35
+ },
+ "41101": {
+  "file": "41101.png",
+  "name": "带纹狗鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 42
+ },
+ "41102": {
+  "file": "41102.png",
+  "name": "写鲤",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 37
+ },
+ "41103": {
+  "file": "41103.png",
+  "name": "黑鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 40
+ },
+ "41104": {
+  "file": "41104.png",
+  "name": "银龙鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 152
+ },
+ "41105": {
+  "file": "41105.png",
+  "name": "多鳞沙粒魟",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 173
+ },
+ "41106": {
+  "file": "41106.png",
+  "name": "白斑狗鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 174
+ },
+ "41107": {
+  "file": "41107.png",
+  "name": "黑斑狗鱼",
+  "kind": "fish",
+  "habitat": "river",
+  "price": 191
+ },
+ "41318": {
+  "file": "41318.png",
+  "name": "角扳机鲀",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 16
+ },
+ "41319": {
+  "file": "41319.png",
+  "name": "老虎斑",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 20
+ },
+ "41320": {
+  "file": "41320.png",
+  "name": "帝王鲑",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 38
+ },
+ "41321": {
+  "file": "41321.png",
+  "name": "真多棘鳞鲀",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 39
+ },
+ "41322": {
+  "file": "41322.png",
+  "name": "半光密光鳃鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 37
+ },
+ "41323": {
+  "file": "41323.png",
+  "name": "狮鲆",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 36
+ },
+ "41324": {
+  "file": "41324.png",
+  "name": "豹鳎",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 41
+ },
+ "41325": {
+  "file": "41325.png",
+  "name": "蓝斑条尾魟",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 38
+ },
+ "41326": {
+  "file": "41326.png",
+  "name": "黑斑条尾魟",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 190
+ },
+ "41327": {
+  "file": "41327.png",
+  "name": "孔雀鲆",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 166
+ },
+ "41328": {
+  "file": "41328.png",
+  "name": "黑鲔",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 220
+ },
+ "41329": {
+  "file": "41329.png",
+  "name": "金黄突额隆头鱼",
+  "kind": "fish",
+  "habitat": "sea",
+  "price": 192
+ },
+ "43037": {
+  "file": "43037.png",
+  "name": "红纹寄居蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 61
+ },
+ "43038": {
+  "file": "43038.png",
+  "name": "六腕辐射海星",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 56
+ },
+ "43039": {
+  "file": "43039.png",
+  "name": "糖果条纹虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 57
+ },
+ "43040": {
+  "file": "43040.png",
+  "name": "彩虹螳螂虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 217
+ },
+ "43041": {
+  "file": "43041.png",
+  "name": "青蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 20
+ },
+ "43042": {
+  "file": "43042.png",
+  "name": "海燕海星",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 23
+ },
+ "43061": {
+  "file": "43061.png",
+  "name": "太阳海星",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43063": {
+  "file": "43063.png",
+  "name": "密毛龙虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 213
+ },
+ "43004": {
+  "file": "43004.png",
+  "name": "螯龙虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43007": {
+  "file": "43007.png",
+  "name": "寄居蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 25
+ },
+ "43011": {
+  "file": "43011.png",
+  "name": "虎纹对虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 22
+ },
+ "43014": {
+  "file": "43014.png",
+  "name": "海胆",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 24
+ },
+ "43017": {
+  "file": "43017.png",
+  "name": "正直爱洁蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 26
+ },
+ "43018": {
+  "file": "43018.png",
+  "name": "心鸟蛤",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 64
+ },
+ "43020": {
+  "file": "43020.png",
+  "name": "裸掌盾牌蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43023": {
+  "file": "43023.png",
+  "name": "蓝礼服海胆",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 58
+ },
+ "43029": {
+  "file": "43029.png",
+  "name": "珠贝",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 25
+ },
+ "43030": {
+  "file": "43030.png",
+  "name": "海神后海螯虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 263
+ },
+ "43032": {
+  "file": "43032.png",
+  "name": "火焰海胆",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 214
+ },
+ "43034": {
+  "file": "43034.png",
+  "name": "密刺盲龙虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 220
+ },
+ "43035": {
+  "file": "43035.png",
+  "name": "深海珊瑚蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 250
+ },
+ "43036": {
+  "file": "43036.png",
+  "name": "胜利黎明蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 22
+ },
+ "43043": {
+  "file": "43043.png",
+  "name": "美人虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43044": {
+  "file": "43044.png",
+  "name": "汉堡贝",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 220
+ },
+ "43062": {
+  "file": "43062.png",
+  "name": "波纹龙虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 29
+ },
+ "43064": {
+  "file": "43064.png",
+  "name": "招潮蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 224
+ },
+ "43068": {
+  "file": "43068.png",
+  "name": "海仙人掌",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 52
+ },
+ "43070": {
+  "file": "43070.png",
+  "name": "掌头海葵",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 25
+ },
+ "43097": {
+  "file": "43097.png",
+  "name": "脊尾齿指虾蛄",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 65
+ },
+ "43133": {
+  "file": "43133.png",
+  "name": "疙瘩拳蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 25
+ },
+ "43054": {
+  "file": "43054.png",
+  "name": "紫海扇蛤",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43055": {
+  "file": "43055.png",
+  "name": "天使红虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 68
+ },
+ "43057": {
+  "file": "43057.png",
+  "name": "机械虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 70
+ },
+ "43059": {
+  "file": "43059.png",
+  "name": "斑马螳螂虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 203
+ },
+ "43060": {
+  "file": "43060.png",
+  "name": "扁趾寄居蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43065": {
+  "file": "43065.png",
+  "name": "梭子蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 28
+ },
+ "43066": {
+  "file": "43066.png",
+  "name": "雀尾螳螂虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 171
+ },
+ "43067": {
+  "file": "43067.png",
+  "name": "盘鲍",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 24
+ },
+ "43069": {
+  "file": "43069.png",
+  "name": "水晶蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 68
+ },
+ "43072": {
+  "file": "43072.png",
+  "name": "秀丽硬壳寄居蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43112": {
+  "file": "43112.png",
+  "name": "白对虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 25
+ },
+ "43113": {
+  "file": "43113.png",
+  "name": "丑招潮蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 25
+ },
+ "43114": {
+  "file": "43114.png",
+  "name": "斑蘑海胆",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 21
+ },
+ "43115": {
+  "file": "43115.png",
+  "name": "皇金鲍",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 68
+ },
+ "43116": {
+  "file": "43116.png",
+  "name": "拥剑梭子蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43117": {
+  "file": "43117.png",
+  "name": "花斑箱蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43118": {
+  "file": "43118.png",
+  "name": "拟海螯虾",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 59
+ },
+ "43119": {
+  "file": "43119.png",
+  "name": "猩猩海菊蛤",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 60
+ },
+ "43120": {
+  "file": "43120.png",
+  "name": "大王具足虫",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 222
+ },
+ "43121": {
+  "file": "43121.png",
+  "name": "肥胖秃头蟹",
+  "kind": "shore",
+  "habitat": "intertidal",
+  "price": 198
+ },
+ "44057": {
+  "file": "44057.png",
+  "name": "晓褐蜻",
+  "kind": "insect",
+  "habitat": "river",
+  "price": 33
+ },
+ "44079": {
+  "file": "44079.png",
+  "name": "报喜斑粉蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 13
+ },
+ "44080": {
+  "file": "44080.png",
+  "name": "升天剑凤蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 18
+ },
+ "44081": {
+  "file": "44081.png",
+  "name": "绿缘扁角叶甲",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 42
+ },
+ "44082": {
+  "file": "44082.png",
+  "name": "黑紫蛱蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 180
+ },
+ "44109": {
+  "file": "44109.png",
+  "name": "霸王叶春蜓",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 41
+ },
+ "44110": {
+  "file": "44110.png",
+  "name": "两点赤锯锹",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 37
+ },
+ "44111": {
+  "file": "44111.png",
+  "name": "网丝蛱蝶",
+  "kind": "insect",
+  "habitat": "flowers",
+  "price": 37
+ },
+ "44053": {
+  "file": "44053.png",
+  "name": "步甲虫",
+  "kind": "insect",
+  "habitat": "meadow",
+  "price": 15
+ },
+ "44073": {
+  "file": "44073.png",
+  "name": "疆星步甲",
+  "kind": "insect",
+  "habitat": "meadow",
+  "price": 178
+ },
+ "44083": {
+  "file": "44083.png",
+  "name": "大黑鳃金龟",
+  "kind": "insect",
+  "habitat": "crop",
+  "price": 18
+ },
+ "44093": {
+  "file": "44093.png",
+  "name": "熊蜂",
+  "kind": "insect",
+  "habitat": "flowers",
+  "price": 38
+ },
+ "44102": {
+  "file": "44102.png",
+  "name": "蜜罐蚁",
+  "kind": "insect",
+  "habitat": "meadow",
+  "price": 16
+ },
+ "44103": {
+  "file": "44103.png",
+  "name": "收获蚁",
+  "kind": "insect",
+  "habitat": "meadow",
+  "price": 14
+ },
+ "44106": {
+  "file": "44106.png",
+  "name": "花园葱蜗牛",
+  "kind": "insect",
+  "habitat": "meadow",
+  "price": 12
+ },
+ "44108": {
+  "file": "44108.png",
+  "name": "气步甲",
+  "kind": "insect",
+  "habitat": "meadow",
+  "price": 37
+ },
+ "44112": {
+  "file": "44112.png",
+  "name": "茴香凤蝶",
+  "kind": "insect",
+  "habitat": "flowers",
+  "price": 16
+ },
+ "44054": {
+  "file": "44054.png",
+  "name": "虎斑蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 16
+ },
+ "44062": {
+  "file": "44062.png",
+  "name": "萤火虫",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 16
+ },
+ "44066": {
+  "file": "44066.png",
+  "name": "琉璃小灰蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 37
+ },
+ "44069": {
+  "file": "44069.png",
+  "name": "青带凤蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 35
+ },
+ "44094": {
+  "file": "44094.png",
+  "name": "黄蜻",
+  "kind": "insect",
+  "habitat": "river",
+  "price": 16
+ },
+ "44100": {
+  "file": "44100.png",
+  "name": "桃红颈天牛",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 16
+ },
+ "44101": {
+  "file": "44101.png",
+  "name": "天蓝豆娘",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 37
+ },
+ "44135": {
+  "file": "44135.png",
+  "name": "雪虫",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 12
+ },
+ "44136": {
+  "file": "44136.png",
+  "name": "锯角雪萤",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 42
+ },
+ "44052": {
+  "file": "44052.png",
+  "name": "独角仙",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 36
+ },
+ "44061": {
+  "file": "44061.png",
+  "name": "蚕蛾",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 14
+ },
+ "44064": {
+  "file": "44064.png",
+  "name": "弧丽金龟",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 12
+ },
+ "44067": {
+  "file": "44067.png",
+  "name": "红天蛾",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 33
+ },
+ "44078": {
+  "file": "44078.png",
+  "name": "纱钩蛾",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 146
+ },
+ "44096": {
+  "file": "44096.png",
+  "name": "甘薯龟花金虫",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 37
+ },
+ "44107": {
+  "file": "44107.png",
+  "name": "豹纹守宫",
+  "kind": "insect",
+  "habitat": "meadow",
+  "price": 182
+ },
+ "44137": {
+  "file": "44137.png",
+  "name": "姬蓝星天牛",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 194
+ },
+ "44088": {
+  "file": "44088.png",
+  "name": "帝王彩吉丁",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 38
+ },
+ "44089": {
+  "file": "44089.png",
+  "name": "海角蜜蜂",
+  "kind": "insect",
+  "habitat": "flowers",
+  "price": 17
+ },
+ "44090": {
+  "file": "44090.png",
+  "name": "红裙伪珍蛱蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 45
+ },
+ "44091": {
+  "file": "44091.png",
+  "name": "大王花金龟",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 44
+ },
+ "44092": {
+  "file": "44092.png",
+  "name": "猫头鹰环蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 164
+ },
+ "44115": {
+  "file": "44115.png",
+  "name": "直升机豆娘",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 16
+ },
+ "44116": {
+  "file": "44116.png",
+  "name": "蓝大角花金龟",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 38
+ },
+ "44117": {
+  "file": "44117.png",
+  "name": "幽灵蛾",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 37
+ },
+ "44124": {
+  "file": "44124.png",
+  "name": "血红环瓢虫",
+  "kind": "insect",
+  "habitat": "bushland",
+  "price": 38
+ },
+ "44134": {
+  "file": "44134.png",
+  "name": "青山蜗牛",
+  "kind": "insect",
+  "habitat": "flowers",
+  "price": 37
+ },
+ "44155": {
+  "file": "44155.png",
+  "name": "白金龟",
+  "kind": "insect",
+  "habitat": "bushland",
+  "price": 20
+ },
+ "44156": {
+  "file": "44156.png",
+  "name": "虎头蜂",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 13
+ },
+ "44157": {
+  "file": "44157.png",
+  "name": "酢漿灰蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 12
+ },
+ "44158": {
+  "file": "44158.png",
+  "name": "白玉蜗牛",
+  "kind": "insect",
+  "habitat": "ore",
+  "price": 13
+ },
+ "44159": {
+  "file": "44159.png",
+  "name": "蓝额疏脉蜻",
+  "kind": "insect",
+  "habitat": "river",
+  "price": 36
+ },
+ "44160": {
+  "file": "44160.png",
+  "name": "金斑黑花金龟",
+  "kind": "insect",
+  "habitat": "trees",
+  "price": 37
+ },
+ "44161": {
+  "file": "44161.png",
+  "name": "行军蚁",
+  "kind": "insect",
+  "habitat": "meadow",
+  "price": 32
+ },
+ "44162": {
+  "file": "44162.png",
+  "name": "藤豹大蚕蛾",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 35
+ },
+ "44163": {
+  "file": "44163.png",
+  "name": "宝绿灰蝶",
+  "kind": "insect",
+  "habitat": "air",
+  "price": 180
+ },
+ "44164": {
+  "file": "44164.png",
+  "name": "暴风雪豹纹守宫",
+  "kind": "insect",
+  "habitat": "cliff",
+  "price": 180
+ }
+}

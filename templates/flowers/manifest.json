@@ -1,0 +1,155 @@
+{
+ "white-amaryllis": {
+  "file": "white-amaryllis.png",
+  "name": "amaryllis-bai",
+  "variant": "amaryllis-bai"
+ },
+ "red-amaryllis": {
+  "file": "red-amaryllis.png",
+  "name": "amaryllis-hong",
+  "variant": "amaryllis-hong"
+ },
+ "orange-amaryllis": {
+  "file": "orange-amaryllis.png",
+  "name": "amaryllis-ju",
+  "variant": "amaryllis-ju"
+ },
+ "white-daisy": {
+  "file": "white-daisy.png",
+  "name": "daisy-bai",
+  "variant": "daisy-bai"
+ },
+ "yellow-daisy": {
+  "file": "yellow-daisy.png",
+  "name": "daisy-huang",
+  "variant": "daisy-huang"
+ },
+ "teal-daisy": {
+  "file": "teal-daisy.png",
+  "name": "daisy-qing",
+  "variant": "daisy-qing"
+ },
+ "pink-mooncycle-rose": {
+  "file": "pink-mooncycle-rose.png",
+  "name": "rose-fen",
+  "variant": "rose-fen"
+ },
+ "blue-mooncycle-rose": {
+  "file": "blue-mooncycle-rose.png",
+  "name": "rose-lan",
+  "variant": "rose-lan"
+ },
+ "teal-mooncycle-rose": {
+  "file": "teal-mooncycle-rose.png",
+  "name": "rose-qing",
+  "variant": "rose-qing"
+ },
+ "white-king-protea": {
+  "file": "white-king-protea.png",
+  "name": "protea-bai",
+  "variant": "protea-bai"
+ },
+ "purple-king-protea": {
+  "file": "purple-king-protea.png",
+  "name": "protea-zi",
+  "variant": "protea-zi"
+ },
+ "red-king-protea": {
+  "file": "red-king-protea.png",
+  "name": "protea-hong",
+  "variant": "protea-hong"
+ },
+ "yellow-sunflower": {
+  "file": "yellow-sunflower.png",
+  "name": "sunflower-huang",
+  "variant": "sunflower-huang"
+ },
+ "red-sunflower": {
+  "file": "red-sunflower.png",
+  "name": "sunflower-hong",
+  "variant": "sunflower-hong"
+ },
+ "green-sunflower": {
+  "file": "green-sunflower.png",
+  "name": "sunflower-lv",
+  "variant": "sunflower-lv"
+ },
+ "white-bellflower": {
+  "file": "white-bellflower.png",
+  "name": "campanula-bai",
+  "variant": "campanula-bai"
+ },
+ "yellow-bellflower": {
+  "file": "yellow-bellflower.png",
+  "name": "campanula-huang",
+  "variant": "campanula-huang"
+ },
+ "teal-bellflower": {
+  "file": "teal-bellflower.png",
+  "name": "campanula-qing",
+  "variant": "campanula-qing"
+ },
+ "yellow-dwarf-dahlia": {
+  "file": "yellow-dwarf-dahlia.png",
+  "name": "dahlia-huang",
+  "variant": "dahlia-huang"
+ },
+ "teal-dwarf-dahlia": {
+  "file": "teal-dwarf-dahlia.png",
+  "name": "dahlia-qing",
+  "variant": "dahlia-qing"
+ },
+ "orange-dwarf-dahlia": {
+  "file": "orange-dwarf-dahlia.png",
+  "name": "dahlia-cheng",
+  "variant": "dahlia-cheng"
+ },
+ "white-moss-rose": {
+  "file": "white-moss-rose.png",
+  "name": "portulaca-bai",
+  "variant": "portulaca-bai"
+ },
+ "purple-moss-rose": {
+  "file": "purple-moss-rose.png",
+  "name": "portulaca-zi",
+  "variant": "portulaca-zi"
+ },
+ "red-canna": {
+  "file": "red-canna.png",
+  "name": "canna-hong",
+  "variant": "canna-hong"
+ },
+ "orange-canna": {
+  "file": "orange-canna.png",
+  "name": "canna-cheng",
+  "variant": "canna-cheng"
+ },
+ "violet": {
+  "file": "violet.png",
+  "name": "stock-zi",
+  "variant": "stock-zi"
+ },
+ "pink-violet": {
+  "file": "pink-violet.png",
+  "name": "stock-fen",
+  "variant": "stock-fen"
+ },
+ "white-agapanthus": {
+  "file": "white-agapanthus.png",
+  "name": "agapanthus-bai",
+  "variant": "agapanthus-bai"
+ },
+ "purple-agapanthus": {
+  "file": "purple-agapanthus.png",
+  "name": "agapanthus-zi",
+  "variant": "agapanthus-zi"
+ },
+ "blue-agapanthus": {
+  "file": "blue-agapanthus.png",
+  "name": "agapanthus-lan",
+  "variant": "agapanthus-lan"
+ },
+ "potted-lily": {
+  "file": "potted-lily.png"
+ }
+}
