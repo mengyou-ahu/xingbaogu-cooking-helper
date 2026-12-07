@@ -70,14 +70,41 @@ class Cooking(CustomAction):
     """跑完整烹饪解锁流程。"""
 
     def run(self, context, argv):
+        # 任何异常都要打出来：Maa 会把 custom action 里的异常吞掉，
+        # 日志里只剩一句 done，看不出去哪儿挂的（2026-12-07 踩过）。
+        import traceback
+        try:
+            return self._run(context, argv)
+        except Exception:
+            print("!!! 跑挂了，traceback 如下：")
+            traceback.print_exc()
+            return False
+
+    def _run(self, context, argv):
         from daily.runtime import Runtime
         from cooking_task import CookingRunner
         rt = Runtime(context)
         runner = CookingRunner(rt, log=print)
         # 关键：输入不走 Maa 的 Seize（它打不进这个 Unity 窗口），走自己的 SendInput
         runner.attach_input(GAME_HWND)
-        # 切到「简单」分类（第一个页签）
-        runner.click(100, 50, 1.0)
+        # 从「简单」开始（第一个分类）。以前这里写死 click(100, 50) ——
+        # 那是"简单"选中时的槽位坐标，而且等于每次启动都把分类强行拉回简单，
+        # 简单做完了也不会往「招牌」「宴客」走。改成按高亮块自己认、自己切。
+        from cooking_task import tab_index, tab_highlight, TAB_HL_LEFT
+        # 切到「简单」并且**回头确认真的在简单**。
+        # 2026-12-07：上次跑完停在宴客页，这次启动时顶部分类条没认出来，
+        # switch_tab 就"假设自己已经在简单"返回了成功 —— 一下都没点，
+        # 程序却以为站在简单页，整轮白扫。
+        runner.switch_tab(1)
+        cur = tab_index(runner.grab())
+        if cur != 1:
+            # 认不出来就按绝对位置硬点「简单」的槽位（100,50 一直都在这个按钮上）
+            runner.click(TAB_HL_LEFT[0] + 22, 50, 1.0)
+            cur = tab_index(runner.grab())
+            print(f"  硬点「简单」后：{cur or '仍认不出'}")
+        if cur:
+            runner.tab = cur
+        print(f"当前分类：{cur or '?'}")
         done = runner.run(max_recipes=int(os.environ.get("COOK_MAX", "8")))
         print(""); print("解锁完成:", "；".join(done) if done else "（无）")
         return True
@@ -131,7 +158,47 @@ class Probe(CustomAction):
         return True
 
 
+class _Tee:
+    """同时写面板和控制台的两个出口，再加上一个日志文件。
+
+    面板只显示最后两行，程序一崩就什么都看不见了（2026-12-07 连着两次这么瞎猜）。
+    每次跑都留一份完整日志在 logs/run_*.log，出问题能直接翻。
+    """
+
+    def __init__(self, *streams):
+        self.streams = streams
+
+    def write(self, x):
+        for st in self.streams:
+            try:
+                st.write(x)
+                st.flush()          # 立刻落盘：不然程序没退出前日志文件一直是空的
+            except Exception:
+                pass
+        return len(x)
+
+    def flush(self):
+        for st in self.streams:
+            try:
+                st.flush()
+            except Exception:
+                pass
+
+
+def _setup_log() -> None:
+    import time as _t
+    d = os.path.join(ROOT, "logs")
+    os.makedirs(d, exist_ok=True)
+    path = os.path.join(d, _t.strftime("run_%Y%m%d_%H%M%S.log"))
+    f = open(path, "w", encoding="utf-8", errors="replace")
+    orig = sys.stdout
+    sys.stdout = _Tee(orig, f)
+    sys.stderr = sys.stdout
+    print(f"[日志] {path}")
+
+
 def main() -> int:
+    _setup_log()
     Toolkit.init_option(ROOT)
     res = Resource()
     job0 = res.post_bundle(os.path.join(RT, "resource"))

@@ -353,14 +353,26 @@ class Panel:
         ctk.CTkLabel(qcard, text="选项", font=("Microsoft YaHei UI", 11, "bold"),
                      text_color=TEXT_DIM).pack(anchor="w", padx=20, pady=(14, 6))
 
-        self.quality = tk.BooleanVar(value=False)
-        self.row_quality, self.sw_quality = self._toggle_row(
+        # 紫、金分两个开关（老大 2026-12-07 要的）
+        # 配方自己硬要求某品质时（148 道里 93 道有），这里管不着 —— 该用还是用，
+        # 不然那些菜永远做不出来。这两个开关只管"没写要求时能不能拿高级的凑"。
+        self.allow_purple = tk.BooleanVar(value=False)
+        self.row_purple, self.sw_purple = self._toggle_row(
             qcard,
-            "允许使用高级食材（紫 / 金）",
-            "关着：只用米色底的基础材料，紫色金色一律不碰；打开才允许拿高级的凑",
-            self.quality,
+            "允许用紫色食材",
+            "关着：没写品质要求的菜只拿基础材料；开着：缺基础时允许拿紫色凑",
+            self.allow_purple,
             self._on_quality)
-        self.row_quality.pack(fill="x", padx=16, pady=(2, 14))
+        self.row_purple.pack(fill="x", padx=16, pady=(2, 6))
+
+        self.allow_gold = tk.BooleanVar(value=False)
+        self.row_gold, self.sw_gold = self._toggle_row(
+            qcard,
+            "允许用金色食材",
+            "关着：金色的不碰；开着：缺基础/紫色时允许拿金色凑（更烧料）",
+            self.allow_gold,
+            self._on_quality)
+        self.row_gold.pack(fill="x", padx=16, pady=(0, 14))
 
         # 日志卡
         lcard = ctk.CTkFrame(right, fg_color=CARD, corner_radius=14, border_width=1, border_color=BORDER)
@@ -393,9 +405,11 @@ class Panel:
         return row, sw
 
     def _on_quality(self):
-        on = self.quality.get()
-        self.row_quality.configure(fg_color="#e8f7f2" if on else CARD_HI,
-                                   border_color="#9fdcce" if on else BORDER)
+        for row, var in ((self.row_purple, self.allow_purple),
+                         (self.row_gold, self.allow_gold)):
+            on = var.get()
+            row.configure(fg_color="#e8f7f2" if on else CARD_HI,
+                          border_color="#9fdcce" if on else BORDER)
 
     # ── 置顶开关 ─────────────────────────────────────
     def _apply_pin(self):
@@ -541,7 +555,9 @@ class Panel:
         self.lbl_sub.configure(text="本次已做 0 道")
         self.lbl_cur.configure(text="当前：启动中…")
         env = os.environ.copy()
-        env["COOK_QUALITY"] = "relaxed" if self.quality.get() else "strict"
+        env["COOK_ALLOW_PURPLE"] = "1" if self.allow_purple.get() else "0"
+        env["COOK_ALLOW_GOLD"] = "1" if self.allow_gold.get() else "0"
+        env.pop("COOK_QUALITY", None)
         env["PYTHONIOENCODING"] = "utf-8"
         if self._sel_hwnd:
             env["COOK_HWND"] = str(self._sel_hwnd)   # 连接设置里选的那个窗口
@@ -558,7 +574,12 @@ class Panel:
         self._set_state("running")
         # 关键：跑的时候不能置顶，否则会把游戏压回后面
         self._apply_pin()
-        self._append(f"开始跑（品质策略：{'宽松·允许紫色' if self.quality.get() else '严格·只用基础'}）")
+        qs = ["基础"]
+        if self.allow_purple.get():
+            qs.append("紫")
+        if self.allow_gold.get():
+            qs.append("金")
+        self._append(f"开始跑（允许品质：{' / '.join(qs)}；配方强制要求的另算）")
         self._append("（面板已取消置顶，游戏会到前面来）")
         threading.Thread(target=self._pump, daemon=True).start()
 

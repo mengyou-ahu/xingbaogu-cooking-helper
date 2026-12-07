@@ -20,9 +20,17 @@ ONNX = ROOT / "data" / "train" / "icon_cls.onnx"
 CLASSES = ROOT / "data" / "train" / "icon_classes.json"
 SIZE = 64
 
-BAG_X0, BAG_Y0 = 142, 245
-STEP_X, STEP_Y = 75, 63
-COLS, ROWS = 4, 4
+# ⚠️ 网格**不要**在这里另抄一份。
+# 2026-12-07 的教训：这个文件里曾经写死 BAG_X0=142 / STEP_X=75，
+# cooking_task 里改了网格它不跟着改，于是"单格验证全对、实跑全错"。
+# 现在统一从 cooking_task 里读，改一处、两处都动。
+sys.path.insert(0, str(ROOT / "mp"))
+from cooking_task import BAG_COLS, BAG_ORIGIN, BAG_ROWS, BAG_STEP  # noqa: E402
+from cooking_task import CookingRunner  # noqa: E402
+
+BAG_X0, BAG_Y0 = BAG_ORIGIN
+STEP_X, STEP_Y = BAG_STEP
+COLS, ROWS = BAG_COLS, BAG_ROWS
 
 
 def main() -> int:
@@ -42,10 +50,10 @@ def main() -> int:
     print(f"模型已加载：{len(classes)} 类，输入 {sess.get_inputs()[0].shape}")
     print()
 
-    only = ["state_after_kill_base.png", "explore_base.png"]
+    only = ["cat_615.png", "exp_all.png", "cat_553.png"]
     shots = [ROOT / "calib" / n for n in only if (ROOT / "calib" / n).is_file()]
     for shot in shots:
-        frame = cv2.imread(str(shot))
+        frame = cv2.imdecode(np.fromfile(str(shot), np.uint8), cv2.IMREAD_COLOR)
         if frame is None or frame.shape[:2] != (720, 1280):
             continue
         print(f"== {shot.name}")
@@ -60,6 +68,10 @@ def main() -> int:
                 cell = frame[max(0, cy - half):cy + half, max(0, cx - half):cx + half]
                 if cell.shape[:2] != (2 * half, 2 * half):
                     row.append("  --  ")
+                    continue
+                # 空格子必须先判掉：模型对空槽也会给 0.99 的胡话
+                if CookingRunner._cell_quality(frame, (cx, cy)) == "empty":
+                    row.append("     空")
                     continue
                 img = cell
                 rgb = cv2.cvtColor(img, cv2.COLOR_BGR2RGB).astype(np.float32) / 255.0
